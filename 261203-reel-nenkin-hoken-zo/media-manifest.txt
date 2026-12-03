@@ -1,0 +1,30 @@
+261203-reel-nenkin-hoken-zo — 素材出典・事実確認メモ
+
+## テーマ選定の経緯
+2026-12-03、分析課による投稿実績分析（CSV更新後）を踏まえ、企画課が3案を提案。ユーザーが案2「月収75万円、来年から負担増」(厚生年金の標準報酬月額上限引き上げ)を選定。
+
+## 事実確認（出典）
+厚生労働省の公式資料（PDF）で直接確認：
+https://www.mhlw.go.jp/content/12500000/001653903.pdf
+- 標準報酬月額の上限引き上げスケジュール：65万円→68万円(2027年9月)→71万円(2028年9月)→71万円→75万円(2029年9月)
+- 対象者：現在の上限(65万円)を超える賃金等を受け取っている方。賞与も含めると年収1,000万円程度に相当。
+- 75万円に改正した場合の増加額（１年分、同じ保険料で20年間加入した場合のおおよその金額）：
+  保険料の増加(本人負担分) 11.0万円/年、年金額の増加 12.2万円/年(終身)
+  ※この「20年間加入」という前提は動画内のテロップ(S5)で明示。
+- 根拠法令：2025年(令和7年)6月成立の年金制度改正法。
+
+企画課が提示した「月9,100円／月5,100円」という月額換算値は、報道の二次加工値（MHLW資料の年額を月割りまたは別の加入年数で再計算したもの）であり、一次資料で直接確認できる「年11.0万円/年12.2万円（20年加入時）」を動画内の数値として採用した。
+
+## 実写素材（Pixabay、直近2本(261128/261201)との重複なし）
+- s1-businessman.jpg（S1・S3で使用）: ID 2051664 https://pixabay.com/photos/businessman-boss-man-businessman-2051664/ — 外国通貨・外国語テキストなし。
+- s2-calendar.jpg: ID 660669 https://pixabay.com/photos/calendar-date-time-month-week-660669/ — 数字のみ、外国語テキストなし。
+- s4-coins.jpg: ID 1549058 https://pixabay.com/photos/coin-gold-cash-isolated-tower-1549058/ — 同系統の別カット（1549068等）には仏語の刻印が視認できたため不採用、本採用カットは刻印が判読できないクローズアップを選定。
+- s5-piggy-bank.jpg: ID 6688955 https://pixabay.com/photos/money-saving-money-piggy-bank-6688955/
+- s6-hands.jpg（S6・S7で使用）: ID 63743 https://pixabay.com/photos/hands-friendship-together-holding-hands-63743/
+
+## BGM
+Local Forecast - Elevator by Kevin MacLeod (incompetech.com) / CC BY 4.0。直近2本(Wallpaper／Backed Vibes Clean)と異なる曲。
+
+## 品質チェック
+`npm run check`: 0 errors。Contrast 27/27 WCAG AA合格（S4/S5のhero-num色をそれぞれrgb(133,195,228)/rgb(114,185,224)に調整して対応、背景が明るいため）。
+ブランドカラーはCLAUDE.md更新に伴いスカイブルー(#4FA8D8)を使用。
