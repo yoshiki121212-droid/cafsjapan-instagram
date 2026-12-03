@@ -18,12 +18,21 @@ https://www.mhlw.go.jp/content/12500000/001653903.pdf
 ## 実写素材（Pixabay、直近2本(261128/261201)との重複なし）
 - s1-businessman.jpg（S1・S3で使用）: ID 2051664 https://pixabay.com/photos/businessman-boss-man-businessman-2051664/ — 外国通貨・外国語テキストなし。
 - s2-calendar.jpg: ID 660669 https://pixabay.com/photos/calendar-date-time-month-week-660669/ — 数字のみ、外国語テキストなし。
-- s4-coins.jpg: ID 1549058 https://pixabay.com/photos/coin-gold-cash-isolated-tower-1549058/ — 同系統の別カット（1549068等）には仏語の刻印が視認できたため不採用、本採用カットは刻印が判読できないクローズアップを選定。
+- s4-coins.jpg: ID 4068671 https://pixabay.com/photos/money-wealth-disorder-bank-4068671/ — 大量の古いコインが積み重なったカットで、個々の刻印が判読できないことを確認。
+  ※当初はID 1549058を採用したが、reel-qaの指摘（拡大すると刻印のラテン文字が視認できる）を受けて差し替え。
 - s5-piggy-bank.jpg: ID 6688955 https://pixabay.com/photos/money-saving-money-piggy-bank-6688955/
-- s6-hands.jpg（S6・S7で使用）: ID 63743 https://pixabay.com/photos/hands-friendship-together-holding-hands-63743/
+- s6-generations.jpg: ID 416614 https://pixabay.com/photos/picture-picture-frame-generation-416614/ — 祖父・父・子の3世代が入れ子の写真立てで写るカット。「負担と給付が世代をまたいでつながる」というS6の主張と視覚的に結びつく。
+- s7-notebook.jpg: ID 7292247 https://pixabay.com/photos/man-notes-notebook-writing-creative-7292247/ — ノートにペンで書き込む手元のカット、顔なし。
+  ※S6・S7は当初ID 63743（手つなぎ、モノクロ）を同一クロップで連続使用していたが、reel-qaの指摘（①モノクロ写真が他シーンと浮く、②連続シーンで同一クロップが不自然、③年金・財源の文脈と写真の結びつきが弱い）を受けて、それぞれ別の写真に差し替え。
 
 ## BGM
 Local Forecast - Elevator by Kevin MacLeod (incompetech.com) / CC BY 4.0。直近2本(Wallpaper／Backed Vibes Clean)と異なる曲。
+
+## reel-qa 1回目の指摘と対応
+1. S6/S7が同一のモノクロ手つなぎ写真をほぼ同じクロップで連続使用 → S6をID 416614(3世代の写真立て)、S7をID 7292247(ノート・ペン)にそれぞれ差し替え。
+2. S4のコイン写真(ID 1549058)を拡大すると刻印のラテン文字が視認できる → ID 4068671(古銭が大量に積み重なったカット)に差し替え。
+3. キャプションに保存/シェアを促す一文がなかった → 追加。
+その他(自動チェック・間の取り方・文章の完結性・ブランド一貫性・BGM多様性・数字の正確性)はすべて合格。
 
 ## 品質チェック
 `npm run check`: 0 errors。Contrast 27/27 WCAG AA合格（S4/S5のhero-num色をそれぞれrgb(133,195,228)/rgb(114,185,224)に調整して対応、背景が明るいため）。
