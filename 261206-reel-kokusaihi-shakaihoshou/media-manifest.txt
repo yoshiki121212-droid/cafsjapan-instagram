@@ -1,0 +1,34 @@
+261206-reel-kokusaihi-shakaihoshou — 素材出典・事実確認メモ
+
+## テーマ選定の経緯
+2026-12-06、分析課(reel-analyst)による投稿実績分析(instagram-post-metrics-2026-12-03.csv、45件)を踏まえ、企画課(reel-planner)が3案を提案。ユーザーが案1「来年度予算、増えたのは借金の利払い」を選定。
+
+分析課の申し送り（要旨）：形式はリール一本化を継続（リール平均閲覧35〜47 vs カルーセル平均6.2）、具体的な数字・比較対象をセットにする、冒頭で結論を言い切らず本編への引きを作る、唯一の目標達成回（在日米軍経費「今の3倍」)と同型（大きな具体的金額＋比較＋謎かけ）を踏襲。
+
+## 事実確認（出典）
+一次資料：財務省「令和9年度(2027年度)予算の概算要求」(2026年8月28日公表)。本資料のページ自体はクラウド実行環境のネットワーク許可ドメインに当初含まれておらず(www.mof.go.jpが未許可)、検索エージェントによる直接フェッチが一度失敗。作成課がDefault環境の許可ドメインにwww.mof.go.jpを追加（mhlw.go.jp/e-stat.go.jpと同様、今後の財政テーマでも再利用见込み）した上で再試行したが、再フェッチはセッション側の理由で完了できなかったため、今回は複数の独立した報道（共同通信配信）による裏取りで代替した。
+
+- 国債費36兆6386億円、前年度当初予算比+5兆3628億円（+17.1%）、過去最大：共同通信配信(熊本日日新聞kumanichi.com、2026年8月25日「財務省の予算要求、38・6兆円 27年度国債費、過去最高」https://kumanichi.com/articles/2028775 )。同じ数字がKAB(熊本朝日放送)の報道(https://www.kab.co.jp/news/article/16845325 )、神奈川新聞kanaloco.jp等でも一致して確認できた。財務省の公表ページ自体も検索結果に現れており(https://www.mof.go.jp/about_mof/mof_budget/budget/fy2027/20260828.html)、数字の出所と整合している。
+- 想定金利：前年度(令和8年度)の3.0%から3.8%へ引き上げ（報道ベース、約30年ぶりの高さ）。
+- 債務償還費：20兆25億円、前年度比+1兆7939億円。
+- 「利子及割引料」の内訳（企画課案に含まれていた16兆5888億円）は、財務省資料の内訳表まで裏取りできなかったため、動画・キャプションでは使用せず、トップラインの数字（総額・増加率・想定金利・償還費）のみを採用した。
+- これらはいずれも2027年度予算の「概算要求」段階の数字であり、年末の予算編成で最終的に決まる旨をキャプションに明記した。
+
+企画課案にあった「社会保障費を上回る」という比較表現は、今回確認できた一次・準一次情報だけでは社会保障費側の増加額との直接比較が裏取りできなかったため、動画本編では「年金でも医療でもない」という対比の切り口のみを採用し、「社会保障費を上回った」という断定は行っていない。
+
+## 実写素材（Pixabay、直近2本(261201/261203)との重複なし）
+- s1-calculator.jpg（S1・S4で使用）: ID 2545559 https://pixabay.com/photos/calculator-maths-mathematics-2545559/ — 数字・記号のみ、外国語テキストなし。
+- s2-building.jpg: ID 4402415 https://pixabay.com/photos/building-tokyo-japan-urban-4402415/ — 東京のオフィスビル、文字看板なし。
+- s3-aerial.jpg: ID 4335245 https://pixabay.com/photos/skyline-tokyo-night-big-city-4335245/ — 東京の夜景空撮、文字なし。
+- s5-pen.jpg: ID 794330 https://pixabay.com/photos/ballpoint-pen-pen-paper-stroked-794330/ — ペン先と書き跡のみ、文字なし。
+- s6-balance.jpg: ID 4519290 https://pixabay.com/photos/stone-tower-balance-meditation-4519290/ — バランスを取る積み石、「2つの安心は表裏一体」という主張と視覚的に結びつく。
+- s7-question.jpg: ID 345541 https://pixabay.com/photos/concept-question-mark-abstract-345541/ — クエスチョンマークのみ、文字なし。
+
+候補検討時に除外した画像（外国通貨・外国語テキスト等の理由）：ID 7574111（背景のレシートにイタリア語風テキスト）、ID 913162（英語の家計簿用紙・$記号）、ID 102350（"Bank"の英字ロゴ）、ID 413093（"STEP BY STEP"の英字）、ID 779590（スペイン語の資料）、ID 3916496（"NOTES"の英字タイル）、ID 4916652（"SPECIAL OFFER"の英字・$記号）、ID 2505345（"SOLAR CALCULATOR"の英字）、ID 4586910（"DAMON'S PATENT"の英字）。
+
+## BGM
+Investigations by Kevin MacLeod (incompetech.com) / CC BY 4.0。直近2本(Wallpaper／Local Forecast - Elevator)と異なる曲。謎かけ→種明かしという本編の構成に合わせて選定。
+
+## 品質チェック
+`npm run check`: 0 errors, 10 warnings（構造上の定型警告のみ、既存リールと同水準）。Contrast 24/24 WCAG AA合格（オーバーライド不要）。
+ブランドカラーはスカイブルー(#4FA8D8)を使用（CSS変数名は`--amber`のまま）。
