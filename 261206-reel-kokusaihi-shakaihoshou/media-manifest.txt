@@ -41,3 +41,4 @@ Investigations by Kevin MacLeod (incompetech.com) / CC BY 4.0。直近2本(Wallp
 ## ユーザー確認1回目の指摘と対応
 1. S2/S3/S4のpre-label+hero-num+headlineが一続きの文として読んだ時に助詞「と」が欠けていた → 各headlineの冒頭に「と、」を追加（例:「36.6兆円と、過去最大になりました。」）。
 2. 左上のkickerバナー（ピル型）が目に入りづらく、また本文(headline)との距離が離れすぎていた → ユーザーに複数案（バナー型2案・バナーなし型3案）を静止画で提示し、「バナーなし・白文字＋スカイブルー下線」案を採用。全シーンでkickerを.content内の先頭要素に移動し、headlineのすぐ上に配置（背景なし、下線のみ）。
+3. S1の見出し中「年金」「医療」の色を変えてほしい → `<span style="color:var(--amber);">`（値はスカイブルー）でハイライト。CLAUDE.mdの「見出し中のキーワードをハイライトする」運用に沿った対応。
