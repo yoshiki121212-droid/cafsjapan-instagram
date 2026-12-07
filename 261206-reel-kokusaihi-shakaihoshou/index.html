@@ -178,10 +178,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="50.0" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.63" data-width="1080" data-height="1350">
 
-      <!-- S1 (0 - 6.0): hook, no number yet -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="6.0" data-track-index="0">
+      <!-- S1 (0 - 4.0): hook, no number yet -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="4.30" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-calculator.jpg" alt="" />
         </div>
@@ -204,8 +204,8 @@
         </div>
       </div>
 
-      <!-- S2 (6.0 - 14.5): reveal - kokusaihi 36.6 -->
-      <div id="s2" class="scene clip" data-start="6.0" data-duration="8.5" data-track-index="0">
+      <!-- S2 (4.0 - 9.67): reveal - kokusaihi 36.6 -->
+      <div id="s2" class="scene clip" data-start="4.30" data-duration="5.67" data-track-index="0">
         <div class="photo-wrap">
           <img id="s2-photo" class="photo" src="assets/images/s2-building.jpg" alt="" />
         </div>
@@ -231,8 +231,8 @@
         </div>
       </div>
 
-      <!-- S3 (14.5 - 21.5): +17.1% -->
-      <div id="s3" class="scene clip" data-start="14.5" data-duration="7.0" data-track-index="0">
+      <!-- S3 (9.67 - 14.33): +17.1% -->
+      <div id="s3" class="scene clip" data-start="9.97" data-duration="4.66" data-track-index="0">
         <div class="photo-wrap">
           <img id="s3-photo" class="photo" src="assets/images/s3-aerial.jpg" alt="" />
         </div>
@@ -256,8 +256,8 @@
         </div>
       </div>
 
-      <!-- S4 (21.5 - 29.5): cause - interest rate 3.0 to 3.8 -->
-      <div id="s4" class="scene clip" data-start="21.5" data-duration="8.0" data-track-index="0">
+      <!-- S4 (14.33 - 19.67): cause - interest rate 3.0 to 3.8 -->
+      <div id="s4" class="scene clip" data-start="14.63" data-duration="5.34" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s4-clipboard.jpg" alt="" />
         </div>
@@ -282,8 +282,8 @@
         </div>
       </div>
 
-      <!-- S5 (29.5 - 36.0): repayment +1.8 -->
-      <div id="s5" class="scene clip" data-start="29.5" data-duration="6.5" data-track-index="0">
+      <!-- S5 (19.67 - 24.0): repayment +1.8 -->
+      <div id="s5" class="scene clip" data-start="19.97" data-duration="4.33" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s5-pen.jpg" alt="" />
         </div>
@@ -306,8 +306,8 @@
         </div>
       </div>
 
-      <!-- S6 (36.0 - 44.0): thesis -->
-      <div id="s6" class="scene clip" data-start="36.0" data-duration="8.0" data-track-index="0">
+      <!-- S6 (24.0 - 29.33): thesis -->
+      <div id="s6" class="scene clip" data-start="24.30" data-duration="5.33" data-track-index="0">
         <div class="photo-wrap">
           <img id="s6-photo" class="photo" src="assets/images/s6-balance.jpg" alt="" />
         </div>
@@ -322,7 +322,6 @@
           </svg>
         </div>
         <div class="content">
-          <div id="s6-kicker" class="kicker">財政健全化を求める市民の会は</div>
           <div id="s6-headline" class="headline">財政の安心が崩れると、<br />社会保障の安心も<br />削られると考えます。</div>
           <div id="s6-sub" class="sub">「2つの安心」は<br />表裏一体です。</div>
         </div>
@@ -332,8 +331,8 @@
         </div>
       </div>
 
-      <!-- S7 (44.0 - 50.0): CTA -->
-      <div id="s7" class="scene clip" data-start="44.0" data-duration="6.0" data-track-index="0">
+      <!-- S7 (29.33 - 33.33): CTA -->
+      <div id="s7" class="scene clip" data-start="29.63" data-duration="4.00" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-question.jpg" alt="" />
         </div>
@@ -372,49 +371,48 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 6.0)
-      kenBurns('s1-photo', 0, 6.0);
+      // S1 (0 - 4.3)
+      kenBurns('s1-photo', 0, 4.30);
       slideKicker('s1-kicker', 0.05);
       popIn('s1-headline', 0.3, 0.6);
 
-      // S2 (6.0 - 14.5)
-      kenBurns('s2-photo', 6.0, 8.5);
-      slideKicker('s2-kicker', 6.05);
-      riseIn('s2-prelabel', 6.1, 0.35);
-      popIn('s2-hero', 6.28, 0.6);
-      riseIn('s2-headline', 6.52, 0.5);
+      // S2 (4.3 - 9.97)
+      kenBurns('s2-photo', 4.30, 5.67);
+      slideKicker('s2-kicker', 4.35);
+      riseIn('s2-prelabel', 4.40, 0.35);
+      popIn('s2-hero', 4.58, 0.6);
+      riseIn('s2-headline', 4.82, 0.5);
 
-      // S3 (14.5 - 21.5)
-      kenBurns('s3-photo', 14.5, 7.0);
-      slideKicker('s3-kicker', 14.55);
-      riseIn('s3-prelabel', 14.6, 0.35);
-      popIn('s3-hero', 14.78, 0.6);
-      riseIn('s3-headline', 15.02, 0.5);
+      // S3 (9.97 - 14.63)
+      kenBurns('s3-photo', 9.97, 4.66);
+      slideKicker('s3-kicker', 10.02);
+      riseIn('s3-prelabel', 10.07, 0.35);
+      popIn('s3-hero', 10.25, 0.6);
+      riseIn('s3-headline', 10.49, 0.5);
 
-      // S4 (21.5 - 29.5)
-      kenBurns('s4-photo', 21.5, 8.0);
-      slideKicker('s4-kicker', 21.55);
-      riseIn('s4-prelabel', 21.6, 0.35);
-      popIn('s4-hero', 21.78, 0.6);
-      riseIn('s4-headline', 22.02, 0.5);
+      // S4 (14.63 - 19.97)
+      kenBurns('s4-photo', 14.63, 5.34);
+      slideKicker('s4-kicker', 14.68);
+      riseIn('s4-prelabel', 14.73, 0.35);
+      popIn('s4-hero', 14.91, 0.6);
+      riseIn('s4-headline', 15.15, 0.5);
 
-      // S5 (29.5 - 36.0)
-      kenBurns('s5-photo', 29.5, 6.5);
-      slideKicker('s5-kicker', 29.55);
-      riseIn('s5-prelabel', 29.6, 0.35);
-      popIn('s5-hero', 29.78, 0.6);
-      riseIn('s5-headline', 30.02, 0.5);
+      // S5 (19.97 - 24.3)
+      kenBurns('s5-photo', 19.97, 4.33);
+      slideKicker('s5-kicker', 20.02);
+      riseIn('s5-prelabel', 20.07, 0.35);
+      popIn('s5-hero', 20.25, 0.6);
+      riseIn('s5-headline', 20.49, 0.5);
 
-      // S6 (36.0 - 44.0)
-      kenBurns('s6-photo', 36.0, 8.0);
-      slideKicker('s6-kicker', 36.05);
-      popIn('s6-headline', 36.2, 0.6);
-      riseIn('s6-sub', 36.65, 0.45);
+      // S6 (24.3 - 29.63)
+      kenBurns('s6-photo', 24.30, 5.33);
+      popIn('s6-headline', 24.40, 0.6);
+      riseIn('s6-sub', 24.80, 0.45);
 
-      // S7 (44.0 - 50.0)
-      kenBurns('s7-photo', 44.0, 6.0);
-      popIn('s7-headline', 44.1, 0.6);
-      riseIn('s7-sub', 44.5, 0.45);
+      // S7 (29.63 - 33.63)
+      kenBurns('s7-photo', 29.63, 4.00);
+      popIn('s7-headline', 29.73, 0.6);
+      riseIn('s7-sub', 30.13, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
