@@ -178,10 +178,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="42.0" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="37.55" data-width="1080" data-height="1350">
 
       <!-- S1 (0 - 6.0): hook - the claim, GDP 2% as hero -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="6.0" data-track-index="0">
+      <div id="s1" class="scene clip" data-start="0" data-duration="5.0" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-flag.jpg" alt="" />
         </div>
@@ -204,7 +204,7 @@
       </div>
 
       <!-- S2 (6.0 - 10.5): the amount - 11 trillion yen -->
-      <div id="s2" class="scene clip" data-start="6.0" data-duration="4.5" data-track-index="0">
+      <div id="s2" class="scene clip" data-start="5.0" data-duration="3.7" data-track-index="0">
         <div class="photo-wrap">
           <img id="s2-photo" class="photo" src="assets/images/s2-graph-pen.jpg" alt="" />
         </div>
@@ -231,7 +231,7 @@
       </div>
 
       <!-- S3 (10.5 - 16.5): the base year trick - 2022 -->
-      <div id="s3" class="scene clip" data-start="10.5" data-duration="6.0" data-track-index="0">
+      <div id="s3" class="scene clip" data-start="8.7" data-duration="5.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s3-photo" class="photo" src="assets/images/s3-archive.jpg" alt="" />
         </div>
@@ -258,7 +258,7 @@
       </div>
 
       <!-- S4 (16.5 - 22.5): recompute with current GDP - 1.6% -->
-      <div id="s4" class="scene clip" data-start="16.5" data-duration="6.0" data-track-index="0">
+      <div id="s4" class="scene clip" data-start="14.3" data-duration="5.45" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s4-magnifier.jpg" alt="" />
         </div>
@@ -283,7 +283,7 @@
       </div>
 
       <!-- S5 (22.5 - 29.0): mechanism explanation -->
-      <div id="s5" class="scene clip" data-start="22.5" data-duration="6.5" data-track-index="0">
+      <div id="s5" class="scene clip" data-start="19.75" data-duration="5.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s5-hourglass.jpg" alt="" />
         </div>
@@ -306,7 +306,7 @@
       </div>
 
       <!-- S6 (29.0 - 37.0): thesis -->
-      <div id="s6" class="scene clip" data-start="29.0" data-duration="8.0" data-track-index="0">
+      <div id="s6" class="scene clip" data-start="25.35" data-duration="7.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s6-photo" class="photo" src="assets/images/s6-desk.jpg" alt="" />
         </div>
@@ -331,7 +331,7 @@
       </div>
 
       <!-- S7 (37.0 - 42.0): CTA -->
-      <div id="s7" class="scene clip" data-start="37.0" data-duration="5.0" data-track-index="0">
+      <div id="s7" class="scene clip" data-start="32.95" data-duration="4.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-question-tile.jpg" alt="" />
         </div>
@@ -370,47 +370,47 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 6.0)
-      kenBurns('s1-photo', 0, 6.0);
+      // S1 (0 - 5.0)
+      kenBurns('s1-photo', 0, 5.0);
       slideKicker('s1-kicker', 0.05);
       popIn('s1-hero', 0.2, 0.6);
       riseIn('s1-headline', 0.44, 0.5);
 
-      // S2 (6.0 - 10.5)
-      kenBurns('s2-photo', 6.0, 4.5);
-      slideKicker('s2-kicker', 6.05);
-      riseIn('s2-prelabel', 6.10, 0.35);
-      popIn('s2-hero', 6.28, 0.6);
-      riseIn('s2-headline', 6.52, 0.5);
+      // S2 (5.0 - 8.7)
+      kenBurns('s2-photo', 5.0, 3.7);
+      slideKicker('s2-kicker', 5.05);
+      riseIn('s2-prelabel', 5.10, 0.35);
+      popIn('s2-hero', 5.28, 0.6);
+      riseIn('s2-headline', 5.52, 0.5);
 
-      // S3 (10.5 - 16.5)
-      kenBurns('s3-photo', 10.5, 6.0);
-      slideKicker('s3-kicker', 10.55);
-      riseIn('s3-prelabel', 10.60, 0.35);
-      popIn('s3-hero', 10.78, 0.6);
-      riseIn('s3-headline', 11.02, 0.5);
+      // S3 (8.7 - 14.3)
+      kenBurns('s3-photo', 8.7, 5.6);
+      slideKicker('s3-kicker', 8.75);
+      riseIn('s3-prelabel', 8.80, 0.35);
+      popIn('s3-hero', 8.98, 0.6);
+      riseIn('s3-headline', 9.22, 0.5);
 
-      // S4 (16.5 - 22.5)
-      kenBurns('s4-photo', 16.5, 6.0);
-      slideKicker('s4-kicker', 16.55);
-      riseIn('s4-prelabel', 16.60, 0.35);
-      popIn('s4-hero', 16.78, 0.6);
-      riseIn('s4-headline', 17.02, 0.5);
+      // S4 (14.3 - 19.75)
+      kenBurns('s4-photo', 14.3, 5.45);
+      slideKicker('s4-kicker', 14.35);
+      riseIn('s4-prelabel', 14.40, 0.35);
+      popIn('s4-hero', 14.58, 0.6);
+      riseIn('s4-headline', 14.82, 0.5);
 
-      // S5 (22.5 - 29.0)
-      kenBurns('s5-photo', 22.5, 6.5);
-      slideKicker('s5-kicker', 22.55);
-      popIn('s5-headline', 22.7, 0.6);
+      // S5 (19.75 - 25.35)
+      kenBurns('s5-photo', 19.75, 5.6);
+      slideKicker('s5-kicker', 19.80);
+      popIn('s5-headline', 19.95, 0.6);
 
-      // S6 (29.0 - 37.0)
-      kenBurns('s6-photo', 29.0, 8.0);
-      popIn('s6-headline', 29.1, 0.6);
-      riseIn('s6-sub', 29.5, 0.45);
+      // S6 (25.35 - 32.95)
+      kenBurns('s6-photo', 25.35, 7.6);
+      popIn('s6-headline', 25.45, 0.6);
+      riseIn('s6-sub', 25.85, 0.45);
 
-      // S7 (37.0 - 42.0)
-      kenBurns('s7-photo', 37.0, 5.0);
-      popIn('s7-headline', 37.1, 0.6);
-      riseIn('s7-sub', 37.5, 0.45);
+      // S7 (32.95 - 37.55)
+      kenBurns('s7-photo', 32.95, 4.6);
+      popIn('s7-headline', 33.05, 0.6);
+      riseIn('s7-sub', 33.45, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
