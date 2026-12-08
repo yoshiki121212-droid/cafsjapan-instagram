@@ -55,7 +55,7 @@
         transform-origin: center center;
         will-change: transform;
       }
-      #s2-hero, #s3-hero, #s4-hero {
+      #s1-hero, #s2-hero, #s3-hero, #s4-hero {
         color: var(--amber);
       }
       #s4-hero {
@@ -178,10 +178,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="38.0" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.0" data-width="1080" data-height="1350">
 
-      <!-- S1 (0 - 4.5): hook - the claim -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="4.5" data-track-index="0">
+      <!-- S1 (0 - 6.0): hook - the claim, GDP 2% as hero -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="6.0" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-flag.jpg" alt="" />
         </div>
@@ -194,7 +194,9 @@
         </div>
         <div class="content">
           <div id="s1-kicker" class="kicker">防衛費のニュースで</div>
-          <div id="s1-headline" class="headline">政府が「GDP比2%」<br />達成と発表しました。</div>
+          <div id="s1-prelabel" class="pre-label">政府は防衛費が</div>
+          <div id="s1-hero" class="hero-num">GDP比2%</div>
+          <div id="s1-headline" class="headline" style="margin-top:18px;">に達した、と<br />発表しました。</div>
         </div>
         <div class="footer">
           <div class="handle">@cafs.japan</div>
@@ -202,10 +204,10 @@
         </div>
       </div>
 
-      <!-- S2 (4.5 - 10.5): the amount - 11 trillion yen -->
-      <div id="s2" class="scene clip" data-start="4.5" data-duration="6.0" data-track-index="0">
+      <!-- S2 (6.0 - 10.5): the amount - 11 trillion yen -->
+      <div id="s2" class="scene clip" data-start="6.0" data-duration="4.5" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s2-photo" class="photo" src="assets/images/s2-building.jpg" alt="" />
+          <img id="s2-photo" class="photo" src="assets/images/s2-graph-pen.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -218,10 +220,10 @@
           </svg>
         </div>
         <div class="content">
-          <div id="s2-kicker" class="kicker">2025年度の防衛費は</div>
+          <div id="s2-kicker" class="kicker">その内訳は</div>
           <div id="s2-prelabel" class="pre-label">当初予算と補正予算、合計で</div>
           <div id="s2-hero" class="hero-num">11兆円</div>
-          <div id="s2-headline" class="headline" style="margin-top:18px;">これでGDP比2%の<br />目標に届いた、<br />と説明されています。</div>
+          <div id="s2-headline" class="headline" style="margin-top:18px;">です。</div>
         </div>
         <div class="footer">
           <div class="handle">@cafs.japan</div>
@@ -229,10 +231,10 @@
         </div>
       </div>
 
-      <!-- S3 (10.5 - 16.0): the base year trick - 2022 -->
-      <div id="s3" class="scene clip" data-start="10.5" data-duration="5.5" data-track-index="0">
+      <!-- S3 (10.5 - 16.5): the base year trick - 2022 -->
+      <div id="s3" class="scene clip" data-start="10.5" data-duration="6.0" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s3-photo" class="photo" src="assets/images/s2-building.jpg" alt="" />
+          <img id="s3-photo" class="photo" src="assets/images/s3-archive.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -256,8 +258,8 @@
         </div>
       </div>
 
-      <!-- S4 (16.0 - 22.0): recompute with current GDP - 1.7% -->
-      <div id="s4" class="scene clip" data-start="16.0" data-duration="6.0" data-track-index="0">
+      <!-- S4 (16.5 - 22.5): recompute with current GDP - 1.6% -->
+      <div id="s4" class="scene clip" data-start="16.5" data-duration="6.0" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s4-magnifier.jpg" alt="" />
         </div>
@@ -271,8 +273,8 @@
         </div>
         <div class="content">
           <div id="s4-kicker" class="kicker">同じ11兆円を</div>
-          <div id="s4-prelabel" class="pre-label">2025年度の実際のGDPで計算すると</div>
-          <div id="s4-hero" class="hero-num">1.7%</div>
+          <div id="s4-prelabel" class="pre-label">2025年度のGDP実績で計算すると</div>
+          <div id="s4-hero" class="hero-num">1.6%</div>
           <div id="s4-headline" class="headline" style="margin-top:18px;">と、低くなります。</div>
         </div>
         <div class="footer">
@@ -281,8 +283,8 @@
         </div>
       </div>
 
-      <!-- S5 (22.0 - 28.5): mechanism explanation -->
-      <div id="s5" class="scene clip" data-start="22.0" data-duration="6.5" data-track-index="0">
+      <!-- S5 (22.5 - 29.0): mechanism explanation -->
+      <div id="s5" class="scene clip" data-start="22.5" data-duration="6.5" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s5-hourglass.jpg" alt="" />
         </div>
@@ -304,10 +306,10 @@
         </div>
       </div>
 
-      <!-- S6 (28.5 - 34.0): thesis -->
-      <div id="s6" class="scene clip" data-start="28.5" data-duration="5.5" data-track-index="0">
+      <!-- S6 (29.0 - 37.0): thesis -->
+      <div id="s6" class="scene clip" data-start="29.0" data-duration="8.0" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s6-photo" class="photo" src="assets/images/s4-magnifier.jpg" alt="" />
+          <img id="s6-photo" class="photo" src="assets/images/s6-desk.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -329,10 +331,10 @@
         </div>
       </div>
 
-      <!-- S7 (34.0 - 38.0): CTA -->
-      <div id="s7" class="scene clip" data-start="34.0" data-duration="4.0" data-track-index="0">
+      <!-- S7 (37.0 - 42.0): CTA -->
+      <div id="s7" class="scene clip" data-start="37.0" data-duration="5.0" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s7-photo" class="photo" src="assets/images/s1-flag.jpg" alt="" />
+          <img id="s7-photo" class="photo" src="assets/images/s7-question-tile.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -369,46 +371,48 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 4.5)
-      kenBurns('s1-photo', 0, 4.5);
+      // S1 (0 - 6.0)
+      kenBurns('s1-photo', 0, 6.0);
       slideKicker('s1-kicker', 0.05);
-      popIn('s1-headline', 0.3, 0.6);
+      riseIn('s1-prelabel', 0.10, 0.35);
+      popIn('s1-hero', 0.28, 0.6);
+      riseIn('s1-headline', 0.52, 0.5);
 
-      // S2 (4.5 - 10.5)
-      kenBurns('s2-photo', 4.5, 6.0);
-      slideKicker('s2-kicker', 4.55);
-      riseIn('s2-prelabel', 4.60, 0.35);
-      popIn('s2-hero', 4.78, 0.6);
-      riseIn('s2-headline', 5.02, 0.5);
+      // S2 (6.0 - 10.5)
+      kenBurns('s2-photo', 6.0, 4.5);
+      slideKicker('s2-kicker', 6.05);
+      riseIn('s2-prelabel', 6.10, 0.35);
+      popIn('s2-hero', 6.28, 0.6);
+      riseIn('s2-headline', 6.52, 0.5);
 
-      // S3 (10.5 - 16.0)
-      kenBurns('s3-photo', 10.5, 5.5);
+      // S3 (10.5 - 16.5)
+      kenBurns('s3-photo', 10.5, 6.0);
       slideKicker('s3-kicker', 10.55);
       riseIn('s3-prelabel', 10.60, 0.35);
       popIn('s3-hero', 10.78, 0.6);
       riseIn('s3-headline', 11.02, 0.5);
 
-      // S4 (16.0 - 22.0)
-      kenBurns('s4-photo', 16.0, 6.0);
-      slideKicker('s4-kicker', 16.05);
-      riseIn('s4-prelabel', 16.10, 0.35);
-      popIn('s4-hero', 16.28, 0.6);
-      riseIn('s4-headline', 16.52, 0.5);
+      // S4 (16.5 - 22.5)
+      kenBurns('s4-photo', 16.5, 6.0);
+      slideKicker('s4-kicker', 16.55);
+      riseIn('s4-prelabel', 16.60, 0.35);
+      popIn('s4-hero', 16.78, 0.6);
+      riseIn('s4-headline', 17.02, 0.5);
 
-      // S5 (22.0 - 28.5)
-      kenBurns('s5-photo', 22.0, 6.5);
-      slideKicker('s5-kicker', 22.05);
-      popIn('s5-headline', 22.2, 0.6);
+      // S5 (22.5 - 29.0)
+      kenBurns('s5-photo', 22.5, 6.5);
+      slideKicker('s5-kicker', 22.55);
+      popIn('s5-headline', 22.7, 0.6);
 
-      // S6 (28.5 - 34.0)
-      kenBurns('s6-photo', 28.5, 5.5);
-      popIn('s6-headline', 28.6, 0.6);
-      riseIn('s6-sub', 29.0, 0.45);
+      // S6 (29.0 - 37.0)
+      kenBurns('s6-photo', 29.0, 8.0);
+      popIn('s6-headline', 29.1, 0.6);
+      riseIn('s6-sub', 29.5, 0.45);
 
-      // S7 (34.0 - 38.0)
-      kenBurns('s7-photo', 34.0, 4.0);
-      popIn('s7-headline', 34.1, 0.6);
-      riseIn('s7-sub', 34.5, 0.45);
+      // S7 (37.0 - 42.0)
+      kenBurns('s7-photo', 37.0, 5.0);
+      popIn('s7-headline', 37.1, 0.6);
+      riseIn('s7-sub', 37.5, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
