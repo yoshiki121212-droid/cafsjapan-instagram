@@ -124,6 +124,32 @@
         right: 64px;
         top: 540px;
       }
+      .callout {
+        position: absolute;
+        left: 64px;
+        top: 456px;
+        display: inline-block;
+        background: var(--amber);
+        color: var(--navy-deep);
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 1;
+        padding: 14px 26px;
+        border-radius: 14px;
+        white-space: nowrap;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      }
+      .callout::after {
+        content: "";
+        position: absolute;
+        left: 36px;
+        bottom: -14px;
+        width: 0;
+        height: 0;
+        border-left: 10px solid transparent;
+        border-right: 18px solid transparent;
+        border-top: 16px solid var(--amber);
+      }
       .headline {
         font-family: var(--font-display);
         font-weight: 900;
@@ -191,8 +217,9 @@
             <path d="M14 8l3 2v7a1.5 1.5 0 0 0 3 0v-5l-2-2" />
           </svg>
         </div>
+        <div id="s1-callout" class="callout">2025年12月</div>
         <div class="content">
-          <div id="s1-kicker" class="kicker">25/12、ガソリンの旧暫定税率が廃止され</div>
+          <div id="s1-kicker" class="kicker">ガソリンの旧暫定税率が廃止され</div>
           <div id="s1-prelabel" class="pre-label">1リットルあたり</div>
           <div id="s1-hero" class="hero-num">25.1円</div>
           <div id="s1-headline" class="headline" style="margin-top:18px;">安くなりました。</div>
@@ -369,10 +396,11 @@
 
       // S1 (0 - 5.3)
       kenBurns('s1-photo', 0, 5.3);
-      slideKicker('s1-kicker', 0.05);
-      riseIn('s1-prelabel', 0.10, 0.35);
-      popIn('s1-hero', 0.28, 0.6);
-      riseIn('s1-headline', 0.52, 0.5);
+      popIn('s1-callout', 0.0, 0.5);
+      slideKicker('s1-kicker', 0.10);
+      riseIn('s1-prelabel', 0.15, 0.35);
+      popIn('s1-hero', 0.33, 0.6);
+      riseIn('s1-headline', 0.57, 0.5);
 
       // S2 (5.3 - 9.8)
       kenBurns('s2-photo', 5.3, 4.5);
