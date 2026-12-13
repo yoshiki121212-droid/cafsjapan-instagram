@@ -175,10 +175,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="42.8" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.5" data-width="1080" data-height="1350">
 
-      <!-- S1 (0 - 4.9): the old promise -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="4.9" data-track-index="0">
+      <!-- S1 (0 - 4.5): the old promise -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="4.5" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-trophy.jpg" alt="" />
         </div>
@@ -203,8 +203,8 @@
         </div>
       </div>
 
-      <!-- S2 (4.9 - 12.2): definition -->
-      <div id="s2" class="scene clip" data-start="4.9" data-duration="7.3" data-track-index="0">
+      <!-- S2 (4.5 - 10.9): definition -->
+      <div id="s2" class="scene clip" data-start="4.5" data-duration="6.4" data-track-index="0">
         <div class="photo-wrap">
           <img id="s2-photo" class="photo" src="assets/images/s2-balance-scale.jpg" alt="" />
         </div>
@@ -226,8 +226,8 @@
         </div>
       </div>
 
-      <!-- S3 (12.2 - 18.1): first retreat -->
-      <div id="s3" class="scene clip" data-start="12.2" data-duration="5.9" data-track-index="0">
+      <!-- S3 (10.9 - 15.8): first retreat -->
+      <div id="s3" class="scene clip" data-start="10.9" data-duration="4.9" data-track-index="0">
         <div class="photo-wrap">
           <img id="s3-photo" class="photo" src="assets/images/s3-calendar.jpg" alt="" />
         </div>
@@ -251,8 +251,8 @@
         </div>
       </div>
 
-      <!-- S4 (18.1 - 24.4): second, bigger retreat -->
-      <div id="s4" class="scene clip" data-start="18.1" data-duration="6.3" data-track-index="0">
+      <!-- S4 (15.8 - 21.6): second, bigger retreat -->
+      <div id="s4" class="scene clip" data-start="15.8" data-duration="5.8" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s4-hourglass.jpg" alt="" />
         </div>
@@ -276,8 +276,8 @@
         </div>
       </div>
 
-      <!-- S5 (24.4 - 30.8): reinforcement -->
-      <div id="s5" class="scene clip" data-start="24.4" data-duration="6.4" data-track-index="0">
+      <!-- S5 (21.6 - 27.0): reinforcement -->
+      <div id="s5" class="scene clip" data-start="21.6" data-duration="5.4" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s5-book-pages.jpg" alt="" />
         </div>
@@ -301,8 +301,8 @@
         </div>
       </div>
 
-      <!-- S6 (30.8 - 38.5): thesis -->
-      <div id="s6" class="scene clip" data-start="30.8" data-duration="7.7" data-track-index="0">
+      <!-- S6 (27.0 - 34.7): thesis -->
+      <div id="s6" class="scene clip" data-start="27.0" data-duration="7.7" data-track-index="0">
         <div class="photo-wrap">
           <img id="s6-photo" class="photo" src="assets/images/s6-signpost.jpg" alt="" />
         </div>
@@ -324,8 +324,8 @@
         </div>
       </div>
 
-      <!-- S7 (38.5 - 42.8): CTA -->
-      <div id="s7" class="scene clip" data-start="38.5" data-duration="4.3" data-track-index="0">
+      <!-- S7 (34.7 - 38.5): CTA -->
+      <div id="s7" class="scene clip" data-start="34.7" data-duration="3.8" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-phone-hands.jpg" alt="" />
         </div>
@@ -364,44 +364,44 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 4.9)
-      kenBurns('s1-photo', 0, 4.9);
+      // S1 (0 - 4.5)
+      kenBurns('s1-photo', 0, 4.5);
       slideKicker('s1-kicker', 0.05);
       riseIn('s1-prelabel', 0.10, 0.35);
       popIn('s1-hero', 0.28, 0.6);
       riseIn('s1-headline', 0.52, 0.5);
 
-      // S2 (4.9 - 12.2)
-      kenBurns('s2-photo', 4.9, 7.3);
-      slideKicker('s2-kicker', 4.95);
-      popIn('s2-headline', 5.15, 0.6);
+      // S2 (4.5 - 10.9)
+      kenBurns('s2-photo', 4.5, 6.4);
+      slideKicker('s2-kicker', 4.55);
+      popIn('s2-headline', 4.75, 0.6);
 
-      // S3 (12.2 - 18.1)
-      kenBurns('s3-photo', 12.2, 5.9);
-      slideKicker('s3-kicker', 12.25);
-      popIn('s3-headline', 12.45, 0.6);
+      // S3 (10.9 - 15.8)
+      kenBurns('s3-photo', 10.9, 4.9);
+      slideKicker('s3-kicker', 10.95);
+      popIn('s3-headline', 11.15, 0.6);
 
-      // S4 (18.1 - 24.4)
-      kenBurns('s4-photo', 18.1, 6.3);
-      slideKicker('s4-kicker', 18.15);
-      riseIn('s4-prelabel', 18.20, 0.35);
-      popIn('s4-hero', 18.38, 0.6);
-      riseIn('s4-headline', 18.62, 0.5);
+      // S4 (15.8 - 21.6)
+      kenBurns('s4-photo', 15.8, 5.8);
+      slideKicker('s4-kicker', 15.85);
+      riseIn('s4-prelabel', 15.90, 0.35);
+      popIn('s4-hero', 16.08, 0.6);
+      riseIn('s4-headline', 16.32, 0.5);
 
-      // S5 (24.4 - 30.8)
-      kenBurns('s5-photo', 24.4, 6.4);
-      slideKicker('s5-kicker', 24.45);
-      popIn('s5-headline', 24.65, 0.6);
+      // S5 (21.6 - 27.0)
+      kenBurns('s5-photo', 21.6, 5.4);
+      slideKicker('s5-kicker', 21.65);
+      popIn('s5-headline', 21.85, 0.6);
 
-      // S6 (30.8 - 38.5)
-      kenBurns('s6-photo', 30.8, 7.7);
-      popIn('s6-headline', 30.9, 0.6);
-      riseIn('s6-sub', 31.3, 0.45);
+      // S6 (27.0 - 34.7)
+      kenBurns('s6-photo', 27.0, 7.7);
+      popIn('s6-headline', 27.1, 0.6);
+      riseIn('s6-sub', 27.5, 0.45);
 
-      // S7 (38.5 - 42.8)
-      kenBurns('s7-photo', 38.5, 4.3);
-      popIn('s7-headline', 38.6, 0.6);
-      riseIn('s7-sub', 39.0, 0.45);
+      // S7 (34.7 - 38.5)
+      kenBurns('s7-photo', 34.7, 3.8);
+      popIn('s7-headline', 34.8, 0.6);
+      riseIn('s7-sub', 35.2, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
