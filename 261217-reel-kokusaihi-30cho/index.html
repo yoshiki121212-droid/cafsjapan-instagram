@@ -172,6 +172,17 @@
         font-size: 29px;
         color: rgba(255, 255, 255, 0.68);
       }
+      .caption-label {
+        position: absolute;
+        left: 470px;
+        top: 518px;
+        font-family: var(--font-body);
+        font-weight: 700;
+        font-size: 28px;
+        letter-spacing: 2px;
+        color: rgba(255, 255, 255, 0.82);
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+      }
     </style>
   </head>
   <body>
@@ -303,7 +314,7 @@
       <!-- S6 (26.0 - 34.6): thesis -->
       <div id="s6" class="scene clip" data-start="26.0" data-duration="8.6" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s6-photo" class="photo" src="assets/images/s6-stone-balance.jpg" alt="" />
+          <img id="s6-photo" class="photo" src="assets/images/s6-representative.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -316,7 +327,8 @@
             <path d="M12 14c2 0 3 1.5 4 4" />
           </svg>
         </div>
-        <div class="content">
+        <div id="s6-caption" class="caption-label">代表 桑原由樹</div>
+        <div class="content" style="top:600px;">
           <div id="s6-headline" class="headline">財政健全化を求める市民の会は<br />借金に頼る予算運営の<br />拡大に懸念を持っています。</div>
           <div id="s6-sub" class="sub">利払い負担は、<br />今後も増え続ける見通しです。</div>
         </div>
@@ -399,6 +411,7 @@
 
       // S6 (26.0 - 34.6)
       kenBurns('s6-photo', 26.0, 8.6);
+      riseIn('s6-caption', 26.05, 0.4);
       popIn('s6-headline', 26.1, 0.6);
       riseIn('s6-sub', 26.5, 0.45);
 
