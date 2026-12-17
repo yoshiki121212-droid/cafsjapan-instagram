@@ -1,0 +1,37 @@
+261217-reel-kokusaihi-30cho — 素材・出典マニフェスト
+
+## テーマ
+国債費が2026年度(令和8年度)予算で31兆円を超え、6年連続で過去最大を更新。新規国債発行額29.6兆円・公債依存度24.2%も合わせて提示し、借金に頼る予算運営への懸念を訴える。
+
+## ファクトチェック(企画課の出典を実際に検証)
+- 国債費31兆2758億円、前年度比+3兆579億円、6年連続過去最大:WebSearchで財務省資料の引用を確認(財務省「令和8年度財務省所管予算概算が決まりました」2025年12月26日)。内訳=債務償還費18兆2086億円(+5393億円)、利子及割引料13兆371億円(+2兆5142億円)。
+- 新規国債発行額29兆5840億円(前年度比3.3%増)、公債依存度24.2%:nippon.com記事の引用をWebSearchで確認。新規国債発行が30兆円を下回るのはR7(17年ぶり)に続き2年連続、との記述も確認。
+- 企画課ドラフトにあった「新規国債発行額は5年ぶりの増加」との記述は裏付けが取れなかったため、本編・キャプションともに使用せず「前年度比3.3%増」とのみ記載した。
+- nippon.com・財務省の一次ページ本文は本セッションのネットワーク制限で直接フェッチできず、WebSearchのスニペット経由での確認にとどまる。本文は未閲覧である旨を留保。
+
+## 画像素材(すべて目視確認済み。直近2本=261214・261216とは別素材)
+- S1: assets/images/s1-coin-stack.jpg — Pixabay ID 1481018「coin-stacked-stack-money-pay」https://pixabay.com/photos/coin-stacked-stack-money-pay-1481018/ (白背景の金貨スタック。判読可能な文字なし)
+- S2: assets/images/s2-archive-records.jpg — 共有ストック archive-records-01.jpg (古いレコードボックス、判読可能な文字なし、直近2本未使用)
+- S3: assets/images/s3-wallet-hand.jpg — 共有ストック wallet-hand-01.jpg (財布を持つ手、顔なし、エンボスロゴは抽象紋章で判読不可)
+- S4: assets/images/s4-watch-suit.jpg — 共有ストック watch-suit-01.jpg (スーツ姿の手元・腕時計、顔なし、時計文字盤はローマ数字のみ)
+- S5: assets/images/s5-magnifier.jpg — 共有ストック magnifier-gold-01.jpg (虫眼鏡、白背景、文字なし)
+- S6: assets/images/s6-stone-balance.jpg — Pixabay ID 4519290「stone-tower-balance-meditation」https://pixabay.com/photos/stone-tower-balance-meditation-4519290/ (積み石のバランス、文字なし)
+- S7: assets/images/s7-notebook-pen.jpg — 共有ストック notebook-pen-01.jpg (ノートに手書きする手、顔なし、文字は判読不能な手書き)
+
+却下した候補(外国語テキスト・ブランド名が判読可能だったため):
+- Pixabay 18061/17965(英国コイン、"DECUS ET TUTAMEN"のラテン語刻印)
+- Pixabay 1463732(ワックスシール、"W"の文字)
+- Pixabay 2654081(契約書、"BUYER"/"EXECUTED THE"の英語)
+- Pixabay 4847730(書類、ロシア語+英語"GUARANTEE QUALITY")
+- Pixabay 7574111 / 共有ストック calculator-finance-01.jpg(電卓、英語ボタン表記+イタリア語レシート。過去プロジェクトでも同一画像が却下された経緯あり)
+- 共有ストック coins-stack-01.jpg(スイスの20ラッペン硬貨、数字「20」が目立ち本編の数字と紛らわしい)
+- 共有ストック desk-notepad-01.jpg(MacBookキーボード、"command"/"option"等の英語表記)
+- 共有ストック piggy-bank-01.jpg(胴体に判読しづらいが文字の書き込みあり)
+
+新規採用した2点はPixabayから取得後、assets/stock/coin-stack-tower-01.jpg・assets/stock/stone-tower-balance-01.jpg としてライブラリにも保存済み。
+
+## BGM
+Investigations by Kevin MacLeod (incompetech.com) — incompetech.comから直接ダウンロード(APIキー不要)。直近のリール(261214=Marty Gots a Plan、261216=Thinking Music、261210=Lightless Dawn)とは異なる曲。
+
+## フォント
+Zen Kaku Gothic New Black(900)を本編で使用した文字のみサブセット化し、assets/fonts/zen-kaku-gothic-new-900.woff2 として埋め込み。
