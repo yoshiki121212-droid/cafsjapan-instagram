@@ -18,7 +18,7 @@
 ## 画像素材(すべて目視確認済み。直近2本=261216・261217とは別素材)
 - S1: assets/images/s1-papers-overwhelm.jpg — 共有ストック papers-overwhelm-01.jpg(書類に埋もれる人物、顔は書類で隠れ判読可能な文字なし、直近2本未使用)
 - S2: assets/images/s3-hospital-corridor.jpg — 共有ストック hospital-corridor-01.jpg(クリニック風の廊下、非常口ピクトグラムのみで判読可能な文字なし)
-- S3: assets/images/s3-balance-stones.jpg — Pixabay ID 6546233「stones-rock-balance-balanced-rocks」https://pixabay.com/photos/stones-rock-balance-balanced-rocks-6546233/ (浜辺の積まれた石、文字・外国語表記・人物なし)。【差し替え・2026-12-19】当初このシーンに使っていたassets/images/s5-justice-scale.jpg(共有ストックjustice-scale-01.jpg)は、reel-qaの指摘で261210-reel-gasolinzei-zaigen/assets/images/s6-justice-scale.jpgとMD5完全一致の同一ファイルと判明(11日・3本前のリールで使用済み、「直近2本」の形式ルールの対象外だが実質的な使い回しに当たるため差し替え)。明るい日中のビーチ写真のため、このシーン限定でscrim(暗幕)を強めにし、アンバー(スカイブルー)文字のコントラストをWCAG AA基準に適合させた。
+- S3: assets/images/s3-mirror-corridor.jpg — Pixabay ID 2594781「silhouette-corridor-hallway」https://pixabay.com/photos/silhouette-corridor-hallway-interior-2594781/ (鏡張りの通路を歩く人物のシルエット、顔・肌・識別可能な特徴は一切写っていない完全な逆光シルエット、文字・外国語表記・ブランド名なし)。【再差し替え・2026-12-19】このシーンの画像は2回差し替えている。①当初のjustice-scale-01.jpgはreel-qaの指摘で261210-reel-gasolinzei-zaigen/assets/images/s6-justice-scale.jpgとMD5完全一致と判明し差し替え。②1回目の差し替え先だったPixabay ID 6546233(balance-stones-beach)も、reel-qaの再チェックでassets/stock/balance-scale-antique-01.jpgや261120-reel-bouei-genzei/assets/images/s3-balanced-stones.jpg(MD5完全一致、1ヶ月前使用)と同一と判明し、再度差し替えた。今回採用した2594781は、ダウンロード直後に全リポジトリのMD5一覧と突き合わせて重複がないことを確認済み。明るめの鏡面通路のため、このシーン限定でscrim(暗幕)を強めにし、アンバー(スカイブルー)文字のコントラストをWCAG AA基準に適合させた(23/23合格)。
 - S4: assets/images/s2-crane-fog.jpg — Pixabay ID 4784612「construction-cranes」https://pixabay.com/photos/construction-cranes-construction-site-4784612/ (霧の中のクレーン、ロゴは極小・判読不可)
 - S5: assets/images/s4-hands-generations.jpg — 共有ストック hands-generations-01.jpg(高齢者と若年者の手、顔なし・文字なし)
 - S6: assets/images/s6-umbrella-rain.jpg — Pixabay ID 2567377「black-umbrella-water-drops-raining」https://pixabay.com/photos/black-umbrella-water-drops-raining-2567377/ (黒い傘と雨、文字なし)
@@ -31,9 +31,13 @@
 - 共有ストック desk-workspace-01.jpg(マウスに"Logitech"のブランド名)
 - 共有ストック wall-hole-01.jpg(廃墟の破れた壁、本編のトーンに対して演出が強すぎるため不採用)
 - Pixabay 1161140(正義の女神像・目隠し・天秤、却下したjustice-scale-01.jpgと意匠が酷似するため不採用)
-- 共有ストック stone-tower-balance-01.jpg(261217のS6で使用済みのため、直後のこの投稿での再使用を避けるため不採用)
+- 共有ストック stone-tower-balance-01.jpg(261217のS6で使用済みのため不採用)
+- Pixabay 6546233「stones-rock-balance」(=共有ストックbalance-scale-antique-01.jpgおよび261120-reel-bouei-genzei/assets/images/s3-balanced-stones.jpgとMD5完全一致と判明したため、一度採用後に差し替え・不採用)
+- Pixabay 102442(アンティーク天秤、assets/stock/balance-scale-antique-01.jpgとMD5完全一致=261214-reel-kuroji-mokuhyouのS2で5日前に使用済みのため不採用)
+- Pixabay 1481018(金貨の積み重ね、assets/stock/coin-stack-tower-01.jpg=261217のS1で前日使用済みとMD5完全一致のため不採用)
+- Pixabay 2113401(圧力計、"DOBBIE"のブランド名および判読可能な数字目盛りが明瞭なため不採用)
 
-新規採用した3点はPixabayから取得後、assets/stock/crane-fog-01.jpg・assets/stock/umbrella-rain-dark-01.jpg・assets/stock/balance-stones-beach-01.jpg としてライブラリにも保存済み。
+新規採用した3点はPixabayから取得後、assets/stock/crane-fog-01.jpg・assets/stock/umbrella-rain-dark-01.jpg・assets/stock/mirror-corridor-silhouette-01.jpg としてライブラリにも保存済み(balance-stones-beach-01.jpgは重複判明により削除した)。
 
 ## CTA文言の変更(reel-qa指摘・2026-12-19)
 当初のS7見出し「この予算、どう思いますか？」が261217のS7と一言一句同じだったため、「この予算配分は妥当だと思いますか？」に変更(本投稿固有の「配分」の論点を反映)。キャプション本文のCTAも同文言に合わせて修正済み。
