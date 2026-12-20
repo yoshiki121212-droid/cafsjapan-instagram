@@ -190,10 +190,10 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="42.9" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45.5" data-width="1080" data-height="1350">
 
-      <!-- S1 (0 - 5.5): hook, budget request 143 trillion yen, 4th straight record (compressed) -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="5.5" data-track-index="0">
+      <!-- S1 (0 - 5.7): hook, budget request 143 trillion yen, 4th straight record (compressed) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="5.7" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-papers-overwhelm.jpg" alt="" />
         </div>
@@ -218,8 +218,8 @@
         </div>
       </div>
 
-      <!-- S2 (5.5 - 11.2): social security growth capped at 390 billion yen (moved up) -->
-      <div id="s2" class="scene clip" data-start="5.5" data-duration="5.7" data-track-index="0">
+      <!-- S2 (5.7 - 11.7): social security growth capped at 390 billion yen (moved up) -->
+      <div id="s2" class="scene clip" data-start="5.7" data-duration="6.0" data-track-index="0">
         <div class="photo-wrap">
           <img id="s2-photo" class="photo" src="assets/images/s3-hospital-corridor.jpg" alt="" />
         </div>
@@ -244,8 +244,8 @@
         </div>
       </div>
 
-      <!-- S3 (11.2 - 17.5): the gap, +16.8% vs +1%, numbers reconnected on-screen (moved up, redesigned) -->
-      <div id="s3" class="scene clip" data-start="11.2" data-duration="6.3" data-track-index="0">
+      <!-- S3 (11.7 - 18.3): the gap, +16.8% vs +1%, numbers reconnected on-screen (moved up, redesigned) -->
+      <div id="s3" class="scene clip" data-start="11.7" data-duration="6.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s3-photo" class="photo" src="assets/images/s3-mirror-corridor.jpg" alt="" />
         </div>
@@ -269,8 +269,8 @@
         </div>
       </div>
 
-      <!-- S4 (17.5 - 24.0): what drove the budget up (moved down, shortened) -->
-      <div id="s4" class="scene clip" data-start="17.5" data-duration="6.5" data-track-index="0">
+      <!-- S4 (18.3 - 25.1): what drove the budget up (moved down, shortened) -->
+      <div id="s4" class="scene clip" data-start="18.3" data-duration="6.8" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s2-crane-fog.jpg" alt="" />
         </div>
@@ -294,8 +294,8 @@
         </div>
       </div>
 
-      <!-- S5 (24.0 - 30.2): what the social-security cap represents -->
-      <div id="s5" class="scene clip" data-start="24.0" data-duration="6.2" data-track-index="0">
+      <!-- S5 (25.1 - 31.5): what the social-security cap represents -->
+      <div id="s5" class="scene clip" data-start="25.1" data-duration="6.4" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s4-hands-generations.jpg" alt="" />
         </div>
@@ -319,8 +319,8 @@
         </div>
       </div>
 
-      <!-- S6 (30.2 - 38.4): thesis -->
-      <div id="s6" class="scene clip" data-start="30.2" data-duration="8.2" data-track-index="0">
+      <!-- S6 (31.5 - 40.8): thesis -->
+      <div id="s6" class="scene clip" data-start="31.5" data-duration="9.3" data-track-index="0">
         <div class="photo-wrap">
           <img id="s6-photo" class="photo" src="assets/images/s6-representative.jpg" alt="" />
         </div>
@@ -342,8 +342,8 @@
         </div>
       </div>
 
-      <!-- S7 (38.4 - 42.9): CTA -->
-      <div id="s7" class="scene clip" data-start="38.4" data-duration="4.5" data-track-index="0">
+      <!-- S7 (40.8 - 45.5): CTA -->
+      <div id="s7" class="scene clip" data-start="40.8" data-duration="4.7" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-phone-hands.jpg" alt="" />
         </div>
@@ -382,44 +382,44 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 5.5)
-      kenBurns('s1-photo', 0, 5.5);
+      // S1 (0 - 5.7)
+      kenBurns('s1-photo', 0, 5.7);
       slideKicker('s1-kicker', 0.05);
       popIn('s1-hero', 0.26, 0.6);
       riseIn('s1-headline', 0.50, 0.5);
 
-      // S2 (5.5 - 11.2)
-      kenBurns('s2-photo', 5.5, 5.7);
-      slideKicker('s2-kicker', 5.55);
-      riseIn('s2-prelabel', 5.60, 0.35);
-      popIn('s2-hero', 5.78, 0.6);
-      riseIn('s2-headline', 6.02, 0.5);
+      // S2 (5.7 - 11.7)
+      kenBurns('s2-photo', 5.7, 6.0);
+      slideKicker('s2-kicker', 5.75);
+      riseIn('s2-prelabel', 5.80, 0.35);
+      popIn('s2-hero', 5.98, 0.6);
+      riseIn('s2-headline', 6.22, 0.5);
 
-      // S3 (11.2 - 17.5)
-      kenBurns('s3-photo', 11.2, 6.3);
-      slideKicker('s3-kicker', 11.25);
-      popIn('s3-headline', 11.45, 0.6);
+      // S3 (11.7 - 18.3)
+      kenBurns('s3-photo', 11.7, 6.6);
+      slideKicker('s3-kicker', 11.75);
+      popIn('s3-headline', 11.95, 0.6);
 
-      // S4 (17.5 - 24.0)
-      kenBurns('s4-photo', 17.5, 6.5);
-      slideKicker('s4-kicker', 17.55);
-      popIn('s4-headline', 17.75, 0.6);
+      // S4 (18.3 - 25.1)
+      kenBurns('s4-photo', 18.3, 6.8);
+      slideKicker('s4-kicker', 18.35);
+      popIn('s4-headline', 18.55, 0.6);
 
-      // S5 (24.0 - 30.2)
-      kenBurns('s5-photo', 24.0, 6.2);
-      slideKicker('s5-kicker', 24.05);
-      popIn('s5-headline', 24.25, 0.6);
+      // S5 (25.1 - 31.5)
+      kenBurns('s5-photo', 25.1, 6.4);
+      slideKicker('s5-kicker', 25.15);
+      popIn('s5-headline', 25.35, 0.6);
 
-      // S6 (30.2 - 38.4)
-      kenBurns('s6-photo', 30.2, 8.2);
-      riseIn('s6-caption', 30.25, 0.4);
-      popIn('s6-headline', 30.3, 0.6);
-      riseIn('s6-sub', 30.7, 0.45);
+      // S6 (31.5 - 40.8)
+      kenBurns('s6-photo', 31.5, 9.3);
+      riseIn('s6-caption', 31.55, 0.4);
+      popIn('s6-headline', 31.6, 0.6);
+      riseIn('s6-sub', 32.0, 0.45);
 
-      // S7 (38.4 - 42.9)
-      kenBurns('s7-photo', 38.4, 4.5, 1.35);
-      popIn('s7-headline', 38.5, 0.6);
-      riseIn('s7-sub', 38.9, 0.45);
+      // S7 (40.8 - 45.5)
+      kenBurns('s7-photo', 40.8, 4.7, 1.35);
+      popIn('s7-headline', 40.9, 0.6);
+      riseIn('s7-sub', 41.3, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
