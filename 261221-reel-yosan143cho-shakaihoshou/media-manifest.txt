@@ -21,7 +21,7 @@
 - S3: assets/images/s3-mirror-corridor.jpg — Pixabay ID 2594781「silhouette-corridor-hallway」https://pixabay.com/photos/silhouette-corridor-hallway-interior-2594781/ (鏡張りの通路を歩く人物のシルエット、顔・肌・識別可能な特徴は一切写っていない完全な逆光シルエット、文字・外国語表記・ブランド名なし)。【再差し替え・2026-12-19】このシーンの画像は2回差し替えている。①当初のjustice-scale-01.jpgはreel-qaの指摘で261210-reel-gasolinzei-zaigen/assets/images/s6-justice-scale.jpgとMD5完全一致と判明し差し替え。②1回目の差し替え先だったPixabay ID 6546233(balance-stones-beach)も、reel-qaの再チェックでassets/stock/balance-scale-antique-01.jpgや261120-reel-bouei-genzei/assets/images/s3-balanced-stones.jpg(MD5完全一致、1ヶ月前使用)と同一と判明し、再度差し替えた。今回採用した2594781は、ダウンロード直後に全リポジトリのMD5一覧と突き合わせて重複がないことを確認済み。明るめの鏡面通路のため、このシーン限定でscrim(暗幕)を強めにし、アンバー(スカイブルー)文字のコントラストをWCAG AA基準に適合させた(23/23合格)。
 - S4: assets/images/s2-crane-fog.jpg — Pixabay ID 4784612「construction-cranes」https://pixabay.com/photos/construction-cranes-construction-site-4784612/ (霧の中のクレーン、ロゴは極小・判読不可)
 - S5: assets/images/s4-hands-generations.jpg — 共有ストック hands-generations-01.jpg(高齢者と若年者の手、顔なし・文字なし)
-- S6: assets/images/s6-umbrella-rain.jpg — Pixabay ID 2567377「black-umbrella-water-drops-raining」https://pixabay.com/photos/black-umbrella-water-drops-raining-2567377/ (黒い傘と雨、文字なし)
+- S6: assets/images/s6-representative.jpg — 261216・261217と同一の代表写真コンポジット(ロゴ・団体名を合成済みの公式素材、ストック写真の使い回し回避ルールの対象外)。ユーザー指示により261217と同じ背景に変更(当初案のPixabay ID 2567377「黒い傘と雨」は不採用に変更)。
 - S7: assets/images/s7-phone-hands.jpg — 共有ストック s7-phone-hands.jpg(スマートフォンを持つ手、顔なし。261214で使用済みだが直近2本には該当しないため使用可)
 
 却下した候補(外国語テキスト・ブランド名が判読可能、またはテーマに合わないため):
@@ -48,5 +48,8 @@ Hitman by Kevin MacLeod (incompetech.com) — incompetech.comから直接ダウ�
 ## フォント
 Zen Kaku Gothic New Black(900)を本編で使用した文字のみサブセット化し、assets/fonts/zen-kaku-gothic-new-900.woff2 として埋め込み。
 
-## テンポ
-構成見直し後:全体平均 283文字/43.3秒 ≈ 6.54文字/秒(2026-12-17にCLAUDE.mdへ追記した目標テンポ6.2〜6.4文字/秒にほぼ沿う)。各シーンとも読了下限(7文字/秒)に対して約5〜9%の余裕を確保(S3・S4が約5.9〜7.5%とやや最小寄り)。
+## テンポ・時間配分(2026-12-20変更)
+ユーザー指示により、時間配分を直近リール(261217)と同様のペースに合わせ直した。261217の各シーンの文字数/秒(S1〜S5・S7は6.58〜6.73文字/秒、結論シーンS6のみユーザー指示で7.25文字/秒まで切り詰め済み)を踏まえ、本リールも対応するシーンごとに同程度のレートで再計算した:
+- S1 36字/5.5秒≈6.5/秒、S2 38字/5.7秒≈6.7/秒、S3 42字/6.3秒≈6.7/秒、S4 43字/6.5秒≈6.6/秒、S5 35字/5.3秒≈6.6/秒、S6 59字/8.2秒≈7.2/秒(261217のS6と同様、結論シーンのみ読了下限をやや超える速さまで詰めている=ユーザー指示に基づく例外)、S7 30字/4.5秒≈6.7/秒。
+- 全体 283文字/42.0秒 ≈ 6.74文字/秒(261217の6.79文字/秒とほぼ同水準)。
+- S6のみ読了下限(7文字/秒)をわずかに上回るが、これは261217でも同じ理由(ユーザー指示による結論シーンの圧縮)で許容された前例に倣っている。他シーンは5〜7%程度の余裕を確保。

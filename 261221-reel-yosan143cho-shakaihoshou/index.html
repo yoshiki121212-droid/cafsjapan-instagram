@@ -177,13 +177,23 @@
         font-size: 29px;
         color: rgba(255, 255, 255, 0.68);
       }
+      .caption-label {
+        position: absolute;
+        left: 470px;
+        top: 518px;
+        font-family: var(--font-body);
+        font-weight: 700;
+        font-size: 28px;
+        letter-spacing: 2px;
+        color: rgba(255, 255, 255, 0.82);
+      }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="43.3" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.0" data-width="1080" data-height="1350">
 
-      <!-- S1 (0 - 5.6): hook, budget request 143 trillion yen, 4th straight record (compressed) -->
-      <div id="s1" class="scene clip" data-start="0" data-duration="5.6" data-track-index="0">
+      <!-- S1 (0 - 5.5): hook, budget request 143 trillion yen, 4th straight record (compressed) -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="5.5" data-track-index="0">
         <div class="photo-wrap">
           <img id="s1-photo" class="photo" src="assets/images/s1-papers-overwhelm.jpg" alt="" />
         </div>
@@ -208,8 +218,8 @@
         </div>
       </div>
 
-      <!-- S2 (5.6 - 11.5): social security growth capped at 390 billion yen (moved up) -->
-      <div id="s2" class="scene clip" data-start="5.6" data-duration="5.9" data-track-index="0">
+      <!-- S2 (5.5 - 11.2): social security growth capped at 390 billion yen (moved up) -->
+      <div id="s2" class="scene clip" data-start="5.5" data-duration="5.7" data-track-index="0">
         <div class="photo-wrap">
           <img id="s2-photo" class="photo" src="assets/images/s3-hospital-corridor.jpg" alt="" />
         </div>
@@ -234,8 +244,8 @@
         </div>
       </div>
 
-      <!-- S3 (11.5 - 17.9): the gap, +16.8% vs +1%, numbers reconnected on-screen (moved up, redesigned) -->
-      <div id="s3" class="scene clip" data-start="11.5" data-duration="6.4" data-track-index="0">
+      <!-- S3 (11.2 - 17.5): the gap, +16.8% vs +1%, numbers reconnected on-screen (moved up, redesigned) -->
+      <div id="s3" class="scene clip" data-start="11.2" data-duration="6.3" data-track-index="0">
         <div class="photo-wrap">
           <img id="s3-photo" class="photo" src="assets/images/s3-mirror-corridor.jpg" alt="" />
         </div>
@@ -259,8 +269,8 @@
         </div>
       </div>
 
-      <!-- S4 (17.9 - 24.5): what drove the budget up (moved down, shortened) -->
-      <div id="s4" class="scene clip" data-start="17.9" data-duration="6.6" data-track-index="0">
+      <!-- S4 (17.5 - 24.0): what drove the budget up (moved down, shortened) -->
+      <div id="s4" class="scene clip" data-start="17.5" data-duration="6.5" data-track-index="0">
         <div class="photo-wrap">
           <img id="s4-photo" class="photo" src="assets/images/s2-crane-fog.jpg" alt="" />
         </div>
@@ -284,8 +294,8 @@
         </div>
       </div>
 
-      <!-- S5 (24.5 - 29.8): what the social-security cap represents -->
-      <div id="s5" class="scene clip" data-start="24.5" data-duration="5.3" data-track-index="0">
+      <!-- S5 (24.0 - 29.3): what the social-security cap represents -->
+      <div id="s5" class="scene clip" data-start="24.0" data-duration="5.3" data-track-index="0">
         <div class="photo-wrap">
           <img id="s5-photo" class="photo" src="assets/images/s4-hands-generations.jpg" alt="" />
         </div>
@@ -309,10 +319,10 @@
         </div>
       </div>
 
-      <!-- S6 (29.8 - 38.7): thesis -->
-      <div id="s6" class="scene clip" data-start="29.8" data-duration="8.9" data-track-index="0">
+      <!-- S6 (29.3 - 37.5): thesis -->
+      <div id="s6" class="scene clip" data-start="29.3" data-duration="8.2" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s6-photo" class="photo" src="assets/images/s6-umbrella-rain.jpg" alt="" />
+          <img id="s6-photo" class="photo" src="assets/images/s6-representative.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -321,7 +331,8 @@
             <path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5Z" />
           </svg>
         </div>
-        <div class="content">
+        <div id="s6-caption" class="caption-label">代表 桑原由樹</div>
+        <div class="content" style="top:600px;">
           <div id="s6-headline" class="headline">財政健全化を求める市民の会は<br />予算膨張に見合う<br />社会保障の安心を求めます。</div>
           <div id="s6-sub" class="sub">財源の裏付けのない拡大は、<br />将来の負担になります。</div>
         </div>
@@ -331,8 +342,8 @@
         </div>
       </div>
 
-      <!-- S7 (38.7 - 43.3): CTA -->
-      <div id="s7" class="scene clip" data-start="38.7" data-duration="4.6" data-track-index="0">
+      <!-- S7 (37.5 - 42.0): CTA -->
+      <div id="s7" class="scene clip" data-start="37.5" data-duration="4.5" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-phone-hands.jpg" alt="" />
         </div>
@@ -371,43 +382,44 @@
         tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
       }
 
-      // S1 (0 - 5.6)
-      kenBurns('s1-photo', 0, 5.6);
+      // S1 (0 - 5.5)
+      kenBurns('s1-photo', 0, 5.5);
       slideKicker('s1-kicker', 0.05);
       popIn('s1-hero', 0.26, 0.6);
       riseIn('s1-headline', 0.50, 0.5);
 
-      // S2 (5.6 - 11.5)
-      kenBurns('s2-photo', 5.6, 5.9);
-      slideKicker('s2-kicker', 5.65);
-      riseIn('s2-prelabel', 5.70, 0.35);
-      popIn('s2-hero', 5.88, 0.6);
-      riseIn('s2-headline', 6.12, 0.5);
+      // S2 (5.5 - 11.2)
+      kenBurns('s2-photo', 5.5, 5.7);
+      slideKicker('s2-kicker', 5.55);
+      riseIn('s2-prelabel', 5.60, 0.35);
+      popIn('s2-hero', 5.78, 0.6);
+      riseIn('s2-headline', 6.02, 0.5);
 
-      // S3 (11.5 - 17.9)
-      kenBurns('s3-photo', 11.5, 6.4);
-      slideKicker('s3-kicker', 11.55);
-      popIn('s3-headline', 11.75, 0.6);
+      // S3 (11.2 - 17.5)
+      kenBurns('s3-photo', 11.2, 6.3);
+      slideKicker('s3-kicker', 11.25);
+      popIn('s3-headline', 11.45, 0.6);
 
-      // S4 (17.9 - 24.5)
-      kenBurns('s4-photo', 17.9, 6.6);
-      slideKicker('s4-kicker', 17.95);
-      popIn('s4-headline', 18.15, 0.6);
+      // S4 (17.5 - 24.0)
+      kenBurns('s4-photo', 17.5, 6.5);
+      slideKicker('s4-kicker', 17.55);
+      popIn('s4-headline', 17.75, 0.6);
 
-      // S5 (24.5 - 29.8)
-      kenBurns('s5-photo', 24.5, 5.3);
-      slideKicker('s5-kicker', 24.55);
-      popIn('s5-headline', 24.75, 0.6);
+      // S5 (24.0 - 29.3)
+      kenBurns('s5-photo', 24.0, 5.3);
+      slideKicker('s5-kicker', 24.05);
+      popIn('s5-headline', 24.25, 0.6);
 
-      // S6 (29.8 - 38.7)
-      kenBurns('s6-photo', 29.8, 8.9);
-      popIn('s6-headline', 29.9, 0.6);
-      riseIn('s6-sub', 30.3, 0.45);
+      // S6 (29.3 - 37.5)
+      kenBurns('s6-photo', 29.3, 8.2);
+      riseIn('s6-caption', 29.35, 0.4);
+      popIn('s6-headline', 29.4, 0.6);
+      riseIn('s6-sub', 29.8, 0.45);
 
-      // S7 (38.7 - 43.3)
-      kenBurns('s7-photo', 38.7, 4.6, 1.35);
-      popIn('s7-headline', 38.8, 0.6);
-      riseIn('s7-sub', 39.2, 0.45);
+      // S7 (37.5 - 42.0)
+      kenBurns('s7-photo', 37.5, 4.5, 1.35);
+      popIn('s7-headline', 37.6, 0.6);
+      riseIn('s7-sub', 38.0, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;
