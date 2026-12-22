@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: 'Zen Kaku Gothic New Black';
+        font-style: normal;
+        font-weight: 900;
+        src: url('assets/fonts/zen-kaku-gothic-new-900.woff2') format('woff2');
+      }
+      :root {
+        --navy: #0b1420;
+        --navy-deep: #060c14;
+        --amber: #4fa8d8;
+        --amber-soft: rgba(79, 168, 216, 0.22);
+        --ink: #ffffff;
+        --sub-ink: #cfd8e2;
+        --font-display: 'Zen Kaku Gothic New Black', 'Noto Sans JP', sans-serif;
+        --font-body: 'Noto Sans JP', sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1350px;
+        overflow: hidden;
+        background: var(--navy);
+      }
+      #root {
+        width: 1080px;
+        height: 1350px;
+        position: relative;
+        font-family: var(--font-body);
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        background: var(--navy);
+      }
+      .photo-wrap {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      .photo {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform-origin: center center;
+        will-change: transform;
+      }
+      #s2-hero, #s4-hero {
+        color: var(--amber);
+      }
+      .pre-label {
+        font-family: var(--font-body);
+        font-weight: 700;
+        color: var(--ink);
+        font-size: 40px;
+        margin-bottom: 10px;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+      }
+      .scrim {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 82% 8%, var(--amber-soft), transparent 55%),
+          linear-gradient(180deg, rgba(6, 12, 20, 0.62) 0%, rgba(6, 12, 20, 0.34) 30%, rgba(6, 12, 20, 0.58) 52%, rgba(6, 12, 20, 0.80) 68%, rgba(6, 12, 20, 0.92) 100%);
+      }
+      .logo-badge {
+        position: absolute;
+        top: 96px;
+        left: 64px;
+        width: 92px;
+        height: 92px;
+        border-radius: 50%;
+        border: 3px solid rgba(255, 255, 255, 0.92);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+        overflow: hidden;
+        background: var(--navy-deep);
+      }
+      .logo-badge img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+      }
+      .icon-badge {
+        position: absolute;
+        top: 96px;
+        right: 64px;
+        width: 88px;
+        height: 88px;
+        border-radius: 50%;
+        background: rgba(79, 168, 216, 0.92);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .icon-badge svg { width: 46px; height: 46px; }
+      .kicker {
+        display: inline-block;
+        background: none;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 42px;
+        line-height: 1.3;
+        padding: 0 0 10px 0;
+        white-space: nowrap;
+        margin-bottom: 20px;
+        border-bottom: 5px solid var(--amber);
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+      }
+      .content {
+        position: absolute;
+        left: 64px;
+        right: 64px;
+        top: 540px;
+      }
+      .headline {
+        font-family: var(--font-display);
+        font-weight: 900;
+        color: var(--ink);
+        font-size: 64px;
+        line-height: 1.32;
+        width: 920px;
+        text-shadow: 0 2px 18px rgba(0, 0, 0, 0.5);
+      }
+      .sub {
+        margin-top: 28px;
+        font-family: var(--font-body);
+        font-weight: 500;
+        color: var(--sub-ink);
+        font-size: 36px;
+        line-height: 1.45;
+        width: 900px;
+        text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+      }
+      .hero-num {
+        font-family: var(--font-display);
+        font-weight: 900;
+        color: var(--ink);
+        font-size: 120px;
+        line-height: 1;
+        text-shadow: 0 4px 22px rgba(0, 0, 0, 0.55);
+      }
+      .footer {
+        position: absolute;
+        left: 64px;
+        bottom: 64px;
+        display: flex;
+        flex-direction: row;
+        align-items: baseline;
+        gap: 16px;
+      }
+      .footer .handle {
+        font-family: var(--font-body);
+        font-weight: 700;
+        font-size: 32px;
+        color: var(--ink);
+      }
+      .footer .org {
+        font-family: var(--font-body);
+        font-weight: 400;
+        font-size: 29px;
+        color: rgba(255, 255, 255, 0.68);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.1" data-width="1080" data-height="1350">
+
+      <!-- S1 (0 - 4.6): hook -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="4.6" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s1-photo" class="photo" src="assets/images/s1-rain-window.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+            <line x1="8" y1="3" x2="8" y2="7" />
+            <line x1="16" y1="3" x2="16" y2="7" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s1-kicker" class="kicker">2027年1月から</div>
+          <div id="s1-headline" class="headline" style="margin-top:18px;">増税なのに、<br />手取りは1円も<br />変わりません。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S2 (4.6 - 8.9): new 1% defense special income tax -->
+      <div id="s2" class="scene clip" data-start="4.6" data-duration="4.3" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s2-photo" class="photo" src="assets/images/s2-japan-flag.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="7" cy="7" r="3" />
+            <circle cx="17" cy="17" r="3" />
+            <line x1="5" y1="19" x2="19" y2="5" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s2-kicker" class="kicker">所得税に</div>
+          <div id="s2-hero" class="hero-num" style="margin-top:14px;">1%</div>
+          <div id="s2-headline" class="headline" style="margin-top:18px;">上乗せする<br />「防衛特別所得税」が<br />始まります。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S3 (8.9 - 15.4): offset, combined rate unchanged -->
+      <div id="s3" class="scene clip" data-start="8.9" data-duration="6.5" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s3-photo" class="photo" src="assets/images/s3-coffee-cup.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="7 7 3 11 7 15" />
+            <line x1="3" y1="11" x2="21" y2="11" />
+            <polyline points="17 17 21 13 17 9" />
+            <line x1="21" y1="13" x2="3" y2="13" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s3-kicker" class="kicker">同時に</div>
+          <div id="s3-headline" class="headline" style="margin-top:18px;">復興特別所得税が<span style="color:var(--amber);">2.1%→1.1%</span>に<br />下がるため<br />合計の上乗せ分は変わりません。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S4 (15.4 - 20.3): reconstruction tax period extended 10 years -->
+      <div id="s4" class="scene clip" data-start="15.4" data-duration="4.9" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s4-photo" class="photo" src="assets/images/s4-hourglass.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 0M7 21c0-5 10-5 10 0" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s4-kicker" class="kicker">復興特別所得税は</div>
+          <div id="s4-hero" class="hero-num" style="margin-top:14px;">10年延長</div>
+          <div id="s4-headline" class="headline" style="margin-top:18px;">2047年まで<br />続くことになりました。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S5 (20.3 - 24.6): defense tax has no stated end date -->
+      <div id="s5" class="scene clip" data-start="20.3" data-duration="4.3" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s5-photo" class="photo" src="assets/images/s5-question-tile.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M9.2 9.5c0-1.4 1.2-2.6 2.8-2.6s2.8 1.1 2.8 2.4c0 2.9-3 1.7-3 4.2" />
+            <circle cx="12" cy="17.3" r="0.5" fill="#ffffff" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s5-kicker" class="kicker">一方、防衛特別所得税は</div>
+          <div id="s5-headline" class="headline" style="margin-top:18px;">終了する時期が<br />示されていません。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S6 (24.6 - 34.9): thesis -->
+      <div id="s6" class="scene clip" data-start="24.6" data-duration="10.3" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s6-photo" class="photo" src="assets/images/s6-gavel.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2 4 5v6c0 5 3.5 8.5 8 11 4.5-2.5 8-6 8-11V5Z" />
+            <polyline points="8.5 12 11 14.5 15.5 9.5" />
+          </svg>
+        </div>
+        <div class="content">
+          <div id="s6-headline" class="headline">財政健全化を求める市民の会は<br />「変わらない」という言葉の<br />中身を見るべきだと考えます。</div>
+          <div id="s6-sub" class="sub">静かに積み上がる負担は、<br />将来の安心を損ないます。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <!-- S7 (34.9 - 40.1): CTA -->
+      <div id="s7" class="scene clip" data-start="34.9" data-duration="5.2" data-track-index="0">
+        <div class="photo-wrap">
+          <img id="s7-photo" class="photo" src="assets/images/s7-umbrella-closeup.jpg" alt="" />
+        </div>
+        <div class="scrim"></div>
+        <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
+        <div class="icon-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 5h18v11H9l-4 4v-4H3Z" />
+          </svg>
+        </div>
+        <div class="content" style="top:600px;">
+          <div id="s7-headline" class="headline">この税の仕組み、<br />分かりやすかったですか？</div>
+          <div id="s7-sub" class="sub">コメントで教えてください。</div>
+        </div>
+        <div class="footer">
+          <div class="handle">@cafs.japan</div>
+          <div class="org">財政健全化を求める市民の会</div>
+        </div>
+      </div>
+
+      <audio id="bgm" src="media/bgm.mp3" data-start="0" data-track-index="60" data-volume="0.5" data-fade-in="0.5" data-fade-out="1.2"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+
+      function kenBurns(id, start, duration, endScale) {
+        tl.fromTo('#' + id, { scale: 1.0 }, { scale: endScale || 1.08, duration: duration, ease: 'none' }, start);
+      }
+      function slideKicker(id, start) {
+        tl.fromTo('#' + id, { x: -46 }, { x: 0, duration: 0.42, ease: 'power3.out' }, start);
+      }
+      function popIn(id, start, dur) {
+        tl.fromTo('#' + id, { scale: 0.7, y: 18 }, { scale: 1, y: 0, duration: dur || 0.6, ease: 'back.out(1.6)' }, start);
+      }
+      function riseIn(id, start, dur) {
+        tl.fromTo('#' + id, { y: 22, opacity: 0.001 }, { y: 0, opacity: 1, duration: dur || 0.45, ease: 'power2.out' }, start);
+      }
+
+      // S1 (0 - 4.6)
+      kenBurns('s1-photo', 0, 4.6);
+      slideKicker('s1-kicker', 0.05);
+      popIn('s1-headline', 0.25, 0.6);
+
+      // S2 (4.6 - 8.9)
+      kenBurns('s2-photo', 4.6, 4.3);
+      slideKicker('s2-kicker', 4.65);
+      popIn('s2-hero', 4.83, 0.6);
+      riseIn('s2-headline', 5.07, 0.5);
+
+      // S3 (8.9 - 15.4)
+      kenBurns('s3-photo', 8.9, 6.5);
+      slideKicker('s3-kicker', 8.95);
+      popIn('s3-headline', 9.15, 0.6);
+
+      // S4 (15.4 - 20.3)
+      kenBurns('s4-photo', 15.4, 4.9);
+      slideKicker('s4-kicker', 15.45);
+      popIn('s4-hero', 15.63, 0.6);
+      riseIn('s4-headline', 15.87, 0.5);
+
+      // S5 (20.3 - 24.6)
+      kenBurns('s5-photo', 20.3, 4.3);
+      slideKicker('s5-kicker', 20.35);
+      popIn('s5-headline', 20.55, 0.6);
+
+      // S6 (24.6 - 34.9)
+      kenBurns('s6-photo', 24.6, 10.3);
+      popIn('s6-headline', 24.7, 0.6);
+      riseIn('s6-sub', 25.1, 0.45);
+
+      // S7 (34.9 - 40.1)
+      kenBurns('s7-photo', 34.9, 5.2, 1.35);
+      popIn('s7-headline', 35.0, 0.6);
+      riseIn('s7-sub', 35.4, 0.45);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
