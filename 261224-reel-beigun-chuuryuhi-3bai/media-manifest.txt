@@ -1,0 +1,52 @@
+261224-reel-beigun-chuuryuhi-3bai / 米軍駐留費、3倍要求の結末
+=====================================================
+
+## テーマ選定の経緯
+- 分析課(reel-analyst)がinstagram-post-metrics-2026-12-22.csvを分析し、企画課(reel-planner)への申し送りを作成。
+- 企画課が3案を提示。案1「米軍駐留費、3倍要求の結末」(在日米軍駐留経費・ホストネーション・サポートの増額交渉)をユーザーが選定。
+- 過去の11/13投稿「在日米軍経費3倍要求」のテーマを、交渉が進展した現時点の情報で更新・深掘りする位置づけ。
+
+## 事実確認(forkエージェントによるWeb調査、2026-12-23実施)
+- 現行(2022〜2026年度)の「同盟強靭化予算」総額:1兆551億円/5年間(単年度平均約2110億円)。MOFA関連報道・IWJ等の報道で確認。
+- アメリカ側の当初要求:現行の約3倍、3兆円超。共同通信・東京新聞・赤旗など複数媒体で独立に確認(政治的立場の異なる媒体間で数字が一致)。
+- 【重要・最新情報での更新】企画課の原案は東京新聞12/21記事の「1兆円台後半」という表現を使用していたが、fork調査で本日(2026-12-23)付のNHK報道およびテレビ朝日系(ANN)報道を確認し、交渉が「1.6兆円台」での最終調整・大筋合意の段階まで進んでいることが分かったため、より具体的・最新のこの数字に差し替えた。
+- 現行比の倍率「約1.5倍」:1.6兆円台 ÷ 1兆551億円 ≒ 1.52倍で算出。
+- 基地強化費用(弾薬庫防護等)を含む可能性:報道にある見通しであり、内訳の正式な確定情報ではないため、本編S5では「含まれる見通しです」という既報ベースの表現にとどめ、確定情報として断定していない。
+- 注意:12/23時点はあくまで大筋合意・最終調整中の段階であり、正式な署名・合意ではない。本編・キャプションともにこの点を明記した。
+
+## 画像素材(すべてPixabay、新規ソーシング・全リポジトリMD5突合済み)
+各候補は、プロジェクト開始時に構築した全リポジトリ画像のMD5索引(403件)と照合し、重複がないことを確認した上で採用。すべて目視でも外国語テキスト・紛らわしい数字・識別可能な実在人物の顔がないことを確認済み。
+
+- S1: Pixabay ID 80385「aircraft-carrier, flight-deck, navy, military, sailor, silhouette, sunset, backlit, steam」。空母甲板の乗組員シルエット(顔は判別不可)。`assets/stock/carrier-crew-silhouette-01.jpg`にも保存。
+- S2: Pixabay ID 4588073「architecture, building, facade, concrete, modern, berlin, government, monochrome」。幾何学的なコンクリート建築(モノクロ)。`assets/stock/government-building-concrete-01.jpg`にも保存。
+- S3: Pixabay ID 6756396「business, conference room, boardroom, armchairs」。無人の会議室チェア。明るめの背景だったため、このシーンのみ`.scrim`を強化(#s3 .scrim)してブランドトーンに合わせた。`assets/stock/boardroom-chairs-empty-01.jpg`にも保存。
+- S4: Pixabay ID 10201702「mountain, hiker, silhouette, summit, monochrome, black and white」。山頂に立つ後ろ姿のシルエット(顔は写っていない)。`assets/stock/mountain-climber-summit-01.jpg`にも保存。
+- S5: Pixabay ID 376820「night, construction-site, tower-crane, silhouette, backlight, fog」。夜間の建設クレーンのシルエット。`assets/stock/construction-crane-night-01.jpg`にも保存。
+- S6(結論・代表写真): `s6-representative.jpg`は261221/261223からの標準ブランド素材(代表の顔写真とロゴ・団体名を合成済み)をそのまま使用。CLAUDE.mdの標準指示(2026-12-22追加)により、ストック写真の使い回し回避ルールの対象外。
+- S7: Pixabay ID 841434「tunnel, spooky, mysterious, mystic」。コンクリートトンネルの先に光が差し込む構図。`assets/stock/tunnel-glow-dark-01.jpg`にも保存。
+
+### 検討したが不採用にした候補(参考)
+- コインスタック(Pixabay 1481018):261217・261125で既出のためMD5一致により不採用。
+- 電卓(Pixabay 256305):"HP 10bII Financial Calculator"のブランド名・手書き数字が判読可能で不採用。
+- 軍艦(Pixabay 6278912):船体番号・"ALLIED"の看板・電話番号テキストが判読可能で不採用。
+- 標識/フォーク道(Pixabay 2226159):261214で既出のためMD5一致により不採用。
+- 傘(Pixabay 2565518):S7候補として検討したが、直近の261223でも傘モチーフ(別画像)をCTAに使用済みのため、題材の被り感を避けてトンネルに変更。
+
+## テンポ(CLAUDE.md 2026-12-17基準:平均6.2〜6.4文字/秒)
+| シーン | 文字数 | 尺 | 文字/秒 |
+|---|---|---|---|
+| S1 | 26 | 4.1s | 6.34 |
+| S2 | 21 | 3.3s | 6.36 |
+| S3 | 24 | 3.8s | 6.32 |
+| S4 | 21 | 3.3s | 6.36 |
+| S5 | 28 | 4.4s | 6.36 |
+| S6(結論) | 42 | 6.7s | 6.27 |
+| S7(CTA) | 29 | 4.6s | 6.30 |
+
+合計194文字/30.2秒 = 平均6.42文字/秒。全シーンでreel-qaの読了下限(7文字/秒)に対して約10〜12%のバッファを確保。S6(結論)は他シーンの最短(3.3s)に対して約2.0倍で、CLAUDE.mdの目安(1.5〜2倍程度)の上限付近。
+
+## BGM
+Incompetech「Rising」by Kevin MacLeod(CC BY 4.0)。直近3本(261217=Investigations、261221=Hitman、261223=Inspired)と異なる曲を採用。
+
+## 結論シーン(S6)の標準仕様
+CLAUDE.md(2026-12-22追加)の標準指示に従い、代表写真コンポジット(`s6-representative.jpg`)を背景に使用。`.caption-label`で「代表 桑原由樹」を表示、`.content`は`top:600px`。文字数(42字)は他シーン平均(約25字)の1.68倍、尺(6.7s)は他シーンの1.5〜2.0倍の範囲内で、間延びしていないことを確認。
