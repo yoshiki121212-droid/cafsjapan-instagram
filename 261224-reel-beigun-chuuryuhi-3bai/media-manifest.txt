@@ -20,8 +20,10 @@
 - S1: Pixabay ID 80385「aircraft-carrier, flight-deck, navy, military, sailor, silhouette, sunset, backlit, steam」。空母甲板の乗組員シルエット(顔は判別不可)。`assets/stock/carrier-crew-silhouette-01.jpg`にも保存。
 - S2: Pixabay ID 4588073「architecture, building, facade, concrete, modern, berlin, government, monochrome」。幾何学的なコンクリート建築(モノクロ)。`assets/stock/government-building-concrete-01.jpg`にも保存。
 - S3: Pixabay ID 6756396「business, conference room, boardroom, armchairs」。無人の会議室チェア。明るめの背景だったため、このシーンのみ`.scrim`を強化(#s3 .scrim)してブランドトーンに合わせた。`assets/stock/boardroom-chairs-empty-01.jpg`にも保存。
-- S4: Pixabay ID 10201702「mountain, hiker, silhouette, summit, monochrome, black and white」。山頂に立つ後ろ姿のシルエット(顔は写っていない)。`assets/stock/mountain-climber-summit-01.jpg`にも保存。
-- S5: Pixabay ID 376820「night, construction-site, tower-crane, silhouette, backlight, fog」。夜間の建設クレーンのシルエット。`assets/stock/construction-crane-night-01.jpg`にも保存。
+- S4: Pixabay ID 479270「hook, chain, crane, hoist, lifting, industrial, metal, steel, heavy-duty, monochrome」。重量物を吊るフック・チェーンのクローズアップ(「過去最大の負担」という重さを直接示す絵)。`assets/stock/crane-hook-industrial-01.jpg`にも保存。
+  【修正履歴】初稿では山頂の登山者シルエット(Pixabay 10201702)を使用していたが、reel-qaのレビューで「高みを目指す」という抽象的な比喩にとどまり主張(負担の重さ)と直結しないとの指摘を受け、このフック画像に差し替えた。
+- S5: Pixabay ID 2415506「barbed-wire, fence, security, boundary, barrier, protection, perimeter, fortification, blue-sky」。青空を背景にした有刺鉄線のフェンス(「基地を守るための強化」を直接示す絵)。`assets/stock/barbed-wire-fence-sky-01.jpg`にも保存。明るい青空の背景のため、S3と同じ強化scrim(`#s3 .scrim, #s5 .scrim`)を適用してブランドトーンに合わせた。
+  【修正履歴】初稿では夜間建設クレームのシルエット(Pixabay 376820)を使用していたが、reel-qaのレビューで「フレーム平均輝度25/255と暗すぎ、ほぼ暗転に見える」との指摘を受け、より明るく主題との結びつきも明確なこのフェンス画像に差し替えた。
 - S6(結論・代表写真): `s6-representative.jpg`は261221/261223からの標準ブランド素材(代表の顔写真とロゴ・団体名を合成済み)をそのまま使用。CLAUDE.mdの標準指示(2026-12-22追加)により、ストック写真の使い回し回避ルールの対象外。
 - S7: Pixabay ID 841434「tunnel, spooky, mysterious, mystic」。コンクリートトンネルの先に光が差し込む構図。`assets/stock/tunnel-glow-dark-01.jpg`にも保存。
 
@@ -44,6 +46,12 @@
 | S7(CTA) | 29 | 4.6s | 6.30 |
 
 合計194文字/30.2秒 = 平均6.42文字/秒。全シーンでreel-qaの読了下限(7文字/秒)に対して約10〜12%のバッファを確保。S6(結論)は他シーンの最短(3.3s)に対して約2.0倍で、CLAUDE.mdの目安(1.5〜2倍程度)の上限付近。
+
+## reel-qaレビュー結果(1回目)と対応
+- 合否:合格(ユーザー確認への提出可)。自動チェック・テンポ・画像重複(全リポジトリMD5突合)・文章の完結性・キャプション・BGM多様性・ブランド一貫性は全て合格。
+- 指摘1(S4):山頂の登山者シルエットは「高みを目指す」という抽象的な比喩にとどまり、「約1.5倍/過去最大の負担」という主張と直結しない → フック・チェーンの画像に差し替え済み(上記参照)。
+- 指摘2(S5):夜間クレームのシルエットがフレーム平均輝度25/255と暗すぎ、ほぼ暗転に見える → 青空を背景にした有刺鉄線フェンスの画像に差し替え、S3と同じ強化scrimを適用済み(上記参照)。
+- 補足指摘:S4の「過去最大の負担になります。」という一文は、倍率計算(約1.6兆円台÷1兆551億円≒1.52倍)から導かれる合理的な推測だが、「過去最大」という表現そのものを明記した報道の直接引用ではない。数字自体(1兆551億円、1.6兆円台、約1.5倍)は複数媒体で確認済みの事実だが、「過去最大」の評価については作成課の推論であることをここに明記する。
 
 ## BGM
 Incompetech「Rising」by Kevin MacLeod(CC BY 4.0)。直近3本(261217=Investigations、261221=Hitman、261223=Inspired)と異なる曲を採用。
