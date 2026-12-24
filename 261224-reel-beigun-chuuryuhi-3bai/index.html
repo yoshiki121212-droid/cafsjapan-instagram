@@ -73,7 +73,7 @@
           radial-gradient(circle at 82% 8%, var(--amber-soft), transparent 55%),
           linear-gradient(180deg, rgba(6, 12, 20, 0.62) 0%, rgba(6, 12, 20, 0.34) 30%, rgba(6, 12, 20, 0.58) 52%, rgba(6, 12, 20, 0.80) 68%, rgba(6, 12, 20, 0.92) 100%);
       }
-      #s3 .scrim, #s5 .scrim {
+      #s1 .scrim, #s3 .scrim, #s5 .scrim {
         background:
           radial-gradient(circle at 82% 8%, var(--amber-soft), transparent 55%),
           linear-gradient(180deg, rgba(6, 12, 20, 0.72) 0%, rgba(6, 12, 20, 0.52) 30%, rgba(6, 12, 20, 0.76) 52%, rgba(6, 12, 20, 0.90) 68%, rgba(6, 12, 20, 0.97) 100%);
@@ -190,12 +190,12 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="30.2" data-width="1080" data-height="1350">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29.4" data-width="1080" data-height="1350">
 
       <!-- S1 (0 - 4.1): the US demand -->
       <div id="s1" class="scene clip" data-start="0" data-duration="4.1" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s1-photo" class="photo" src="assets/images/s1-carrier-crew.jpg" alt="" />
+          <img id="s1-photo" class="photo" src="assets/images/s1-flag.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -244,7 +244,7 @@
       <!-- S3 (7.4 - 11.2): where negotiations stand now (updated figure) -->
       <div id="s3" class="scene clip" data-start="7.4" data-duration="3.8" data-track-index="0">
         <div class="photo-wrap">
-          <img id="s3-photo" class="photo" src="assets/images/s3-boardroom.jpg" alt="" />
+          <img id="s3-photo" class="photo" src="assets/images/s3-facing-chairs.jpg" alt="" />
         </div>
         <div class="scrim"></div>
         <div class="logo-badge"><img src="assets/images/cafs-logo.png" alt="CAFS" /></div>
@@ -313,8 +313,8 @@
         </div>
       </div>
 
-      <!-- S6 (18.9 - 25.6): thesis -->
-      <div id="s6" class="scene clip" data-start="18.9" data-duration="6.7" data-track-index="0">
+      <!-- S6 (18.9 - 24.8): thesis -->
+      <div id="s6" class="scene clip" data-start="18.9" data-duration="5.9" data-track-index="0">
         <div class="photo-wrap">
           <img id="s6-photo" class="photo" src="assets/images/s6-representative.jpg" alt="" />
         </div>
@@ -328,8 +328,8 @@
         </div>
         <div id="s6-caption" class="caption-label">代表 桑原由樹</div>
         <div class="content" style="top:600px;">
-          <div id="s6-headline" class="headline">財政健全化を求める市民の会は<br />負担増の説明を<br />求めます。</div>
-          <div id="s6-sub" class="sub">決まった後では、<br />検証できません。</div>
+          <div id="s6-headline" class="headline">私たちは在日米軍の<br />経費増額には反対です。</div>
+          <div id="s6-sub" class="sub">日米同盟は傭兵契約では<br />ありません。</div>
         </div>
         <div class="footer">
           <div class="handle">@cafs.japan</div>
@@ -337,8 +337,8 @@
         </div>
       </div>
 
-      <!-- S7 (25.6 - 30.2): CTA -->
-      <div id="s7" class="scene clip" data-start="25.6" data-duration="4.6" data-track-index="0">
+      <!-- S7 (24.8 - 29.4): CTA -->
+      <div id="s7" class="scene clip" data-start="24.8" data-duration="4.6" data-track-index="0">
         <div class="photo-wrap">
           <img id="s7-photo" class="photo" src="assets/images/s7-tunnel.jpg" alt="" />
         </div>
@@ -408,16 +408,16 @@
       slideKicker('s5-kicker', 14.55);
       popIn('s5-headline', 14.75, 0.6);
 
-      // S6 (18.9 - 25.6)
-      kenBurns('s6-photo', 18.9, 6.7);
+      // S6 (18.9 - 24.8)
+      kenBurns('s6-photo', 18.9, 5.9);
       riseIn('s6-caption', 18.95, 0.4);
       popIn('s6-headline', 19.0, 0.6);
       riseIn('s6-sub', 19.4, 0.45);
 
-      // S7 (25.6 - 30.2)
-      kenBurns('s7-photo', 25.6, 4.6, 1.35);
-      popIn('s7-headline', 25.7, 0.6);
-      riseIn('s7-sub', 26.1, 0.45);
+      // S7 (24.8 - 29.4)
+      kenBurns('s7-photo', 24.8, 4.6, 1.35);
+      popIn('s7-headline', 24.9, 0.6);
+      riseIn('s7-sub', 25.3, 0.45);
 
       window.__timelines = window.__timelines || {};
       window.__timelines['main'] = tl;

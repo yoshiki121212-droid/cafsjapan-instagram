@@ -17,9 +17,10 @@
 ## 画像素材(すべてPixabay、新規ソーシング・全リポジトリMD5突合済み)
 各候補は、プロジェクト開始時に構築した全リポジトリ画像のMD5索引(403件)と照合し、重複がないことを確認した上で採用。すべて目視でも外国語テキスト・紛らわしい数字・識別可能な実在人物の顔がないことを確認済み。
 
-- S1: Pixabay ID 80385「aircraft-carrier, flight-deck, navy, military, sailor, silhouette, sunset, backlit, steam」。空母甲板の乗組員シルエット(顔は判別不可)。`assets/stock/carrier-crew-silhouette-01.jpg`にも保存。
+- S1: Pixabay ID 21442「japan, japanese, flag, national-flag, hinomaru」。261208-reel-bouei-gdp2percent/assets/images/s1-flag.jpg と完全に同一のファイル(MD5一致)。ユーザーから「以前と同じ日米の国旗をメインとしたものに」とのご要望があったが、過去リール・ストック双方を確認した限り「日米両国の国旗が一緒に写った」ファイルは見当たらず、ユーザーが念頭に置かれていたのはこの日章旗(日本国旗)単体の画像と判断し、そのまま再使用した。Pixabayで日米両国旗が並ぶ適切な実写素材(外国語テキストや識別可能な顔が写らないもの)も探したが、見つからなかった。すでにブランド標準として使用実績のある画像のため、使い回し回避ルールの例外として扱った。
 - S2: Pixabay ID 4588073「architecture, building, facade, concrete, modern, berlin, government, monochrome」。幾何学的なコンクリート建築(モノクロ)。`assets/stock/government-building-concrete-01.jpg`にも保存。
-- S3: Pixabay ID 6756396「business, conference room, boardroom, armchairs」。無人の会議室チェア。明るめの背景だったため、このシーンのみ`.scrim`を強化(#s3 .scrim)してブランドトーンに合わせた。`assets/stock/boardroom-chairs-empty-01.jpg`にも保存。
+- S3: Pixabay ID 2583879「table, chair, interior, window, silhouette, meeting, conference, minimal, modern, backlit, shoji, empty」。障子窓を背景に、向かい合わせに置かれた2脚の椅子と小さなテーブル(2者が対話する場を示唆する構図)。明るめの背景のため`.scrim`を強化(#s3 .scrim)。`assets/stock/facing-chairs-silhouette-01.jpg`にも保存。
+  【修正履歴】初稿では列になった5脚の会議室チェア(Pixabay 6756396)を使用していたが、ユーザーから「交渉の写真は実際に交渉している画像にできないか」とのご要望があった。実際の交渉担当者が写り、かつ識別可能な顔や外国語テキストが写り込まない実写素材はPixabay上に見当たらなかった(候補として検討したビジネス会議の写真は、いずれもモデルの顔がはっきり識別できるため不採用)。代替として、2者が向かい合って座る構図の本画像に差し替え、「交渉」をより直接的に示唆する絵にした。
 - S4: Pixabay ID 479270「hook, chain, crane, hoist, lifting, industrial, metal, steel, heavy-duty, monochrome」。重量物を吊るフック・チェーンのクローズアップ(「過去最大の負担」という重さを直接示す絵)。`assets/stock/crane-hook-industrial-01.jpg`にも保存。
   【修正履歴】初稿では山頂の登山者シルエット(Pixabay 10201702)を使用していたが、reel-qaのレビューで「高みを目指す」という抽象的な比喩にとどまり主張(負担の重さ)と直結しないとの指摘を受け、このフック画像に差し替えた。
 - S5: Pixabay ID 2415506「barbed-wire, fence, security, boundary, barrier, protection, perimeter, fortification, blue-sky」。青空を背景にした有刺鉄線のフェンス(「基地を守るための強化」を直接示す絵)。`assets/stock/barbed-wire-fence-sky-01.jpg`にも保存。明るい青空の背景のため、S3と同じ強化scrim(`#s3 .scrim, #s5 .scrim`)を適用してブランドトーンに合わせた。
@@ -42,10 +43,11 @@
 | S3 | 24 | 3.8s | 6.32 |
 | S4 | 21 | 3.3s | 6.36 |
 | S5 | 28 | 4.4s | 6.36 |
-| S6(結論) | 42 | 6.7s | 6.27 |
+| S6(結論) | 37 | 5.9s | 6.27 |
 | S7(CTA) | 29 | 4.6s | 6.30 |
 
-合計194文字/30.2秒 = 平均6.42文字/秒。全シーンでreel-qaの読了下限(7文字/秒)に対して約10〜12%のバッファを確保。S6(結論)は他シーンの最短(3.3s)に対して約2.0倍で、CLAUDE.mdの目安(1.5〜2倍程度)の上限付近。
+合計189文字/29.4秒 = 平均6.43文字/秒。全シーンでreel-qaの読了下限(7文字/秒)に対して約10〜12%のバッファを確保。S6(結論)は他シーンの最短(3.3s)に対して約1.79倍で、CLAUDE.mdの目安(1.5〜2倍程度)の範囲内。
+【修正履歴】ユーザーの指示でS6の文言を「財政健全化を求める市民の会は負担増の説明を求めます。/決まった後では、検証できません。」(42字)から「私たちは在日米軍の経費増額には反対です。/日米同盟は傭兵契約ではありません。」(37字)に変更したため、尺を6.7s→5.9sに短縮し、以降のS7の開始時刻も24.8sに調整した(全体尺30.2s→29.4s)。
 
 ## reel-qaレビュー結果(1回目)と対応
 - 合否:合格(ユーザー確認への提出可)。自動チェック・テンポ・画像重複(全リポジトリMD5突合)・文章の完結性・キャプション・BGM多様性・ブランド一貫性は全て合格。
@@ -57,4 +59,6 @@
 Incompetech「Rising」by Kevin MacLeod(CC BY 4.0)。直近3本(261217=Investigations、261221=Hitman、261223=Inspired)と異なる曲を採用。
 
 ## 結論シーン(S6)の標準仕様
-CLAUDE.md(2026-12-22追加)の標準指示に従い、代表写真コンポジット(`s6-representative.jpg`)を背景に使用。`.caption-label`で「代表 桑原由樹」を表示、`.content`は`top:600px`。文字数(42字)は他シーン平均(約25字)の1.68倍、尺(6.7s)は他シーンの1.5〜2.0倍の範囲内で、間延びしていないことを確認。
+CLAUDE.md(2026-12-22追加)の標準指示に従い、代表写真コンポジット(`s6-representative.jpg`)を背景に使用。`.caption-label`で「代表 桑原由樹」を表示、`.content`は`top:600px`。
+【ご質問への回答】「代表 桑原由樹」のラベルはheadline/subとは別の`.caption-label`要素(`#s6-caption`)として実装されており、テンポ計算の対象(kicker+hero-num+headline+sub)には含まれていません。したがって文字数37字にはこのラベルの5文字は含まれておらず、ご指摘の通り含めない扱いになっています。
+文字数(37字)は他シーン平均(約25字)の1.48倍、尺(5.9s)は他シーンの最短(3.3s)の1.79倍で、CLAUDE.mdの目安(1.5〜2倍程度)の範囲内であり、間延びしていないことを確認。
