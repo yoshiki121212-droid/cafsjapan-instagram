@@ -1,0 +1,60 @@
+270101-reel-nenkin-hokenryo-370yen / 年金保険料、また上がります
+=====================================================
+
+## テーマ選定の経緯
+分析課(reel-analyst)がinstagram-post-metrics-2026-12-31.csvを分析。直近2本(261228・261230)が目標の100閲覧前後(97・10、261230は投稿1日のため未確定)で推移していることを踏まえ、企画課(reel-planner)が3案を提示:
+①「3倍要求」結局いくらに(在日米軍駐留費・続報、企画課第一推薦)
+②年金保険料、また上がります(企画課第二推薦)
+③来年始まる"減税"3つ(複合提示の検証)
+ユーザーが②を選定。
+
+## fact-check(制作前の裏取り・CLAUDE.md「出典が未確認の数字は制作前に裏取りする」に基づく)
+企画課の出力時点では「2027年度18,290円・2026年度17,920円」の出典が自治体ページのみで、厚生労働省・日本年金機構の一次資料に未到達との注記があったため、作成課でforkによる追加裏取りを実施。
+- 複数の自治体公式ページ(さいたま市、江戸川区、鹿児島市、仙台市、中央区、江東区、札幌市)が独立に同じ数字(令和9年度18,290円・令和8年度17,920円、差370円)を掲載しており、数字そのものは高い確度で一致。
+- 厚生労働省の報道発表資料(https://www.mhlw.go.jp/stf/houdou/0000190457_00019.html、2026年1月23日付)を実際に取得・PDF本文まで確認した。本文に「本日、令和９年度の国民年金保険料額が公表されたことに伴い」とあり、令和9年度分がこの日付で正式公表された事実を確認。また同PDFの「早割」金額(17,860円、通常保険料から60円引き)から、令和8年度の通常保険料が17,920円であることを直接確認できた(17,860+60=17,920)。
+- 令和9年度18,290円そのものを記載した厚労省一次資料のテーブルには到達できなかった(PDFの別紙がこの発表日の前納額に関するものだったため)。日本年金機構サイト(nenkin.go.jp)はクラウド環境のネットワーク許可ドメイン外で接続不可だった。
+- 結論:複数の独立した自治体公式ページの一致、および厚労省資料による令和8年度分・公表日の直接確認を踏まえ、本編の数字として採用して問題ないと判断した。ただし、保険料改定率そのものの具体的な数値(名目賃金変動率等)までは確認できておらず、キャプションにその旨を明記した。
+- 「5年連続の値上げ」は、当会過去投稿(2026-11-02「年金、増えたのに安心できない？」)で確認済みの「2026年度は前年度比410円増・4年連続の値上げ」という事実からの推論(2027年度も値上げのため、通算5年連続)。新規の外部情報ではなく自団体の既出・確認済み情報に基づく計算。
+
+## 画像素材(すべてPixabay、新規ソーシング・全リポジトリMD5突合済み)
+プロジェクト開始時に構築した全リポジトリ画像のMD5索引(500件)と照合し、重複がないことを確認した上で採用。すべて目視でも外国語テキスト・紛らわしい数字・ブランド名・識別可能な実在人物の顔がないことを確認済み。
+
+- S1: Pixabay ID 2567360「man, senior, adult, suit, jacket, formal, business, hand, standing, shadow, dark, moody, silhouette, mysterious, low-key, contrast, blue, cropped, indoor, portrait」。顔が写らない暗がりの人物シルエット(冒頭フック「あなたの年金保険料が上がる」の当事者性)。`assets/stock/senior-silhouette-dark-01.jpg`にも保存。
+- S2: Pixabay ID 2099944「clock, gear, roman-numeral, timepiece, black, metal, industrial, steampunk, vintage, decor, desktop, round, isolated, dark, mechanism, turbine, propeller, dial, hand, monochrome」。歯車型の黒い置き時計(「すでに確定した金額」というメカニズム的な確実性のメタファー)。`assets/stock/gear-clock-monochrome-01.jpg`にも保存。
+- S3: Pixabay ID 3200619「abacus, counting-frame, arithmetic, mathematics, number, counting, calculation, computation, education, learning, school, classroom, traditional, wood, bead, close-up, pattern, tool, finance, black」。黒い算盤のクローズアップ(年間換算の計算)。`assets/stock/abacus-dark-01.jpg`にも保存。
+- S4: Pixabay ID 6528080「staircase, stairway, interior, architecture, modern, geometric, minimal, industrial, metal, railing, glass, reflection, shadow, dark, moody, abstract, line, pattern, office, building」。暗い室内の工業的な階段(物価・賃金に連動して段階的に上がる仕組みのメタファー)。`assets/stock/staircase-industrial-dark-01.jpg`にも保存。
+- S5: Pixabay ID 6528079「building, skyscraper, architecture, modern, city, urban, facade, contemporary」。青く発光する現代建築の反復する層状構造(「5年連続」の積み重なりのメタファー、ブランドカラーのスカイブルーと自然に一致)。`assets/stock/blue-architectural-layers-01.jpg`にも保存。
+- S6(結論・代表写真): `s6-representative.jpg`は261216以降の標準ブランド素材をそのまま使用。CLAUDE.mdの標準指示(2026-12-22追加)により、ストック写真の使い回し回避ルールの対象外。
+- S7: Pixabay ID 5818603「staircase, stairway, spiral, interior, architecture, window, silhouette, shadow, dark, moody, museum, historic, ornate, banister, railing, curve, indoor, light, dramatic, person」。荘厳な螺旋階段を歩く小さな人影のシルエット(CTA「どう感じましたか」の内省的なトーン)。`assets/stock/grand-staircase-silhouette-01.jpg`にも保存。
+
+### 検討したが不採用にした候補(参考)
+- コインスタック(Pixabay 1481018):261125・261217等で既に複数回使用済みのため不採用(繰り返し使われている定番画像)。
+- 算盤(Pixabay 7574111、計算機):261128「assets/images/s3-calculator.jpg」とMD5完全一致のため不採用。
+- 螺旋階段(Pixabay 63747):261223「assets/images/s5-staircase.jpg」とMD5完全一致のため不採用。
+- 事務書類・押印(Pixabay 4847730):背景が明るい赤でブランドカラー(ネイビー×スカイブルー)と不一致、キリル文字らしき判読可能な外国語テキストと紛らわしい数字の表があり不採用。
+- 証券チャート帳票(Pixabay 5146203):暖色(オレンジ・黄)でブランドトーンと不一致、ろうそく足チャートの紛らわしい数字あり不採用。
+- 金融分析チャート帳票(Pixabay 4900983):明らかなキリル文字(ロシア語)の判読可能なテキストと紛らわしい数字があり不採用。
+- ノートPCのダッシュボード会議风景(Pixabay 10292503):人物の顔が一部写り込み、画面に「WWAZ」等の判読不能な記号的英字列があり雑然としているため不採用。
+- コイン+双葉(Pixabay 3382555):背景が白く明るすぎてブランドトーンと不一致、硬貨の意匠が外国通貨の可能性があり不採用。
+- 木製はしご(Pixabay 2777376):白背景の切り抜き素材で、本プロジェクトの全画面背景写真スタイルに合わないため不採用。
+- 鍵穴(Pixabay 1190507):暖色(茶色)でブランドトーンと不一致のため不採用。
+- 政府庁舎(Pixabay 4588073):261224「assets/images/s2-gov-building.jpg」とMD5完全一致のため不採用。
+
+## テンポ(CLAUDE.md 2026-12-17基準:平均6.2〜6.4文字/秒)
+| シーン | 文字数(kicker+hero+headline[+sub]) | 尺 | 文字/秒 |
+|---|---|---|---|
+| S1 | 4+5+14=23 | 3.6s | 6.39 |
+| S2 | 7+6+14=27 | 4.3s | 6.28 |
+| S3 | 6+5+11=22 | 3.5s | 6.29 |
+| S4 | 4+25=29(hero無し) | 4.6s | 6.30 |
+| S5 | 8+4+14=26 | 4.1s | 6.34 |
+| S6(結論) | 35+14(sub)=49 | 7.6s | 6.45 |
+| S7(CTA) | 16+13(sub)=29 | 4.6s | 6.30 |
+
+合計205文字/32.3秒 = 平均6.35文字/秒(目標6.2〜6.4文字/秒の範囲内)。全シーンでreel-qaの読了下限(7文字/秒)に対して約9〜11%のバッファを確保(S6のみ約8.6%)。S6(結論)は他シーンの最短(S3=3.5s)に対して2.17倍で、CLAUDE.mdの目安(1.5〜2倍程度)をやや超えるが、直近の261230(同じく2.17倍)でreel-qaが許容範囲と判定した前例に準ずる。
+
+## 結論シーン(S6)の標準仕様
+CLAUDE.md(2026-12-22追加)の標準指示に従い、代表写真コンポジット(`s6-representative.jpg`)を背景に使用。`.caption-label`で「代表 桑原由樹」を表示(テンポ計算には含めない)、`.content`は`top:600px`。
+
+## BGM
+Incompetech「Mesmerize」by Kevin MacLeod(CC BY 4.0)。直近6本(261206/261217=Investigations、261221=Hitman、261223=Inspired、261224=Rising、261228=Decisions、261230=Wallpaper)と異なる曲を採用(事前に404で確認できなかった候補:Local_Forecast、Deliberate_Thought、Thinking_Music、Mystery_Sax、Easy_Jam、Perplexed、Cold_Funk、Hep_Cats、Monkeys_Spinning_Monkeys、Sneaky_Adventure、Impact_Prelude、Undercover_Vlog、Virtutes_Instrumenti。Mesmerize・Hustle・Cryptoの3曲がダウンロード可能だった中からMesmerizeを採用)。
